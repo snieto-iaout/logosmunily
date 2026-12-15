@@ -7,34 +7,236 @@
     {
       "destino": "capturas/2026-12_v2.55.1/app-residentes",
       "origen": "tmp/app/residente/{idioma}",
-      "plataforma": "android", "rol": "residente",
-      "idiomas": ["es"],
-      "archivos": ["residente-inicio", "residente-inicio-abajo", "residente-citofonia-llamar-operativo", "residente-visitas", "residente-visitas-frecuentes", "residente-visitas-historial", "residente-visitas-crear-menu", "residente-pqrs", "residente-pqrs-crear", "residente-menu", "residente-fastpass-datos-de-ingreso", "residente-delivery-proveedor", "residente-accesos-frecuentes", "residente-comunicados", "residente-comunicado-detalle", "residente-reservas-areas", "residente-reservas-condiciones-area", "residente-reservas-mis-reservas", "residente-mensajes", "residente-mensajes-chat", "residente-estado-de-cuenta", "residente-estado-de-cuenta-mi-comunidad", "residente-metodo-de-pago", "residente-informacion-personal", "residente-configuraciones", "residente-idioma", "residente-notificaciones"]
+      "plataforma": "android",
+      "rol": "residente",
+      "idiomas": [
+        "es"
+      ],
+      "archivos": [
+        "residente-visitas-crear-menu",
+        "residente-pqrs",
+        "residente-pqrs-crear",
+        "residente-menu",
+        "residente-fastpass-datos-de-ingreso",
+        "residente-delivery-proveedor",
+        "residente-accesos-frecuentes",
+        "residente-reservas-areas",
+        "residente-reservas-condiciones-area",
+        "residente-estado-de-cuenta",
+        "residente-estado-de-cuenta-mi-comunidad",
+        "residente-metodo-de-pago",
+        "residente-informacion-personal",
+        "residente-configuraciones",
+        "residente-idioma",
+        "residente-notificaciones"
+      ]
     },
     {
       "destino": "capturas/2026-12_v2.55.1/app-residentes",
       "origen": "tmp/app/residente/{idioma}",
-      "plataforma": "android", "rol": "residente",
-      "idiomas": ["en"],
-      "archivos": ["residente-inicio", "residente-inicio-abajo", "residente-visitas", "residente-pqrs", "residente-pqrs-crear", "residente-menu", "residente-fastpass-datos-de-ingreso", "residente-delivery-proveedor", "residente-accesos-frecuentes", "residente-comunicados", "residente-reservas-areas", "residente-reservas-condiciones-area", "residente-mensajes", "residente-estado-de-cuenta", "residente-configuraciones"]
+      "plataforma": "android",
+      "rol": "residente",
+      "idiomas": [
+        "en"
+      ],
+      "archivos": [
+        "residente-pqrs",
+        "residente-pqrs-crear",
+        "residente-menu",
+        "residente-fastpass-datos-de-ingreso",
+        "residente-delivery-proveedor",
+        "residente-accesos-frecuentes",
+        "residente-reservas-areas",
+        "residente-reservas-condiciones-area",
+        "residente-estado-de-cuenta",
+        "residente-configuraciones"
+      ]
+    },
+    {
+      "destino": "capturas/2026-12_v2.55.1/app-residentes",
+      "origen": "tmp/app2/residente/{idioma}",
+      "plataforma": "android",
+      "rol": "residente",
+      "idiomas": [
+        "es",
+        "en"
+      ],
+      "archivos": [
+        "residente-inicio",
+        "residente-inicio-abajo",
+        "residente-comunicados",
+        "residente-comunicado-detalle",
+        "residente-visitas",
+        "residente-visita-detalle",
+        "residente-visitas-frecuentes",
+        "residente-visitas-historial",
+        "residente-reservas-mis-reservas",
+        "residente-mensajes",
+        "residente-mensajes-chat",
+        "residente-mensajes-chat-guarda",
+        "residente-citofonia-llamar-operativo",
+        "residente-fastpass-contactos"
+      ],
+      "_nota": "Segunda pasada (15-dic-2026): con datos de ejemplo en UAT."
+    },
+    {
+      "destino": "capturas/2026-12_v2.55.1/app-residentes",
+      "origen": "tmp/app2/onboarding/{idioma}",
+      "plataforma": "android",
+      "rol": "residente",
+      "idiomas": [
+        "es",
+        "en"
+      ],
+      "archivos": [
+        "residente-onboarding-bienvenida",
+        "residente-onboarding-correo",
+        "residente-onboarding-correo-escrito",
+        "residente-onboarding-codigo-edificio",
+        "residente-onboarding-codigo-escrito",
+        "residente-onboarding-datos-personales",
+        "residente-onboarding-unidad",
+        "residente-onboarding-datos-llenos",
+        "residente-onboarding-pendiente"
+      ]
+    },
+    {
+      "destino": "capturas/2026-12_v2.55.1/app-residentes",
+      "origen": "tmp/app2/onboarding/{idioma}",
+      "plataforma": "android",
+      "rol": "residente",
+      "idiomas": [
+        "es"
+      ],
+      "archivos": [
+        "residente-onboarding-gracias"
+      ]
+    },
+    {
+      "destino": "capturas/2026-12_v2.55.1/app-residentes",
+      "origen": "tmp/app2/primer-ingreso/{idioma}",
+      "plataforma": "android",
+      "rol": "residente",
+      "idiomas": [
+        "en"
+      ],
+      "archivos": [
+        "residente-primer-ingreso-terminos",
+        "residente-primer-ingreso-datos",
+        "residente-primer-ingreso-datos-llenos",
+        "residente-primer-ingreso-avatar",
+        "residente-primer-ingreso-avatar-elegido",
+        "residente-primer-ingreso-tutorial-1",
+        "residente-primer-ingreso-tutorial-2",
+        "residente-primer-ingreso-tutorial-3",
+        "residente-primer-ingreso-tutorial-4"
+      ],
+      "_nota": "Primer ingreso de una cuenta nueva: sale una sola vez y la cuenta arranca en inglés."
+    },
+    {
+      "destino": "capturas/2026-12_v2.55.1/app-residentes",
+      "origen": "tmp/app2/primer-ingreso/{idioma}",
+      "plataforma": "android",
+      "rol": "residente",
+      "idiomas": [
+        "es",
+        "en"
+      ],
+      "archivos": [
+        "residente-primer-ingreso-inicio",
+        "residente-primer-ingreso-datos-personales"
+      ]
+    },
+    {
+      "destino": "capturas/2026-12_v2.55.1/munily-operativo",
+      "origen": "tmp/app2/operativo/{idioma}",
+      "plataforma": "android",
+      "rol": "guarda",
+      "idiomas": [
+        "es",
+        "en"
+      ],
+      "archivos": [
+        "operativo-inicio",
+        "operativo-comunicados",
+        "operativo-visitas",
+        "operativo-visitas-historial",
+        "operativo-visita-detalle",
+        "operativo-citofonia-contactos",
+        "operativo-citofonia-historial",
+        "operativo-chats",
+        "operativo-chat-conversacion"
+      ],
+      "_nota": "Segunda pasada (15-dic-2026): con datos de ejemplo en UAT."
     },
     {
       "destino": "capturas/2026-12_v2.55.1/munily-operativo",
       "origen": "tmp/app/operativo/{idioma}",
-      "plataforma": "android", "rol": "guarda",
-      "idiomas": ["es", "en"],
-      "archivos": ["operativo-inicio", "operativo-bitacora", "operativo-visitas", "operativo-visitas-historial", "operativo-citofonia", "operativo-chats", "operativo-menu", "operativo-comunicados"]
+      "plataforma": "android",
+      "rol": "guarda",
+      "idiomas": [
+        "es",
+        "en"
+      ],
+      "archivos": [
+        "operativo-bitacora",
+        "operativo-citofonia",
+        "operativo-menu"
+      ]
     },
     {
       "destino": "capturas/2026-12_uat-2026-12-15/dashboard-admin",
       "origen": "tmp/dashboard/{idioma}",
-      "plataforma": "web", "rol": "administrador",
-      "idiomas": ["es", "en"],
-      "archivos": ["dashboard-inicio", "dashboard-tickets", "dashboard-avisos", "dashboard-chats", "dashboard-reservaciones", "dashboard-asistente-ai", "dashboard-estados-de-cuenta", "dashboard-visitas", "dashboard-acceso-frecuente", "dashboard-emergencias", "dashboard-llamadas", "dashboard-unidades", "dashboard-usuarios", "dashboard-aprobar-usuarios", "dashboard-areas", "dashboard-mi-comunidad"]
+      "plataforma": "web",
+      "rol": "administrador",
+      "idiomas": [
+        "es",
+        "en"
+      ],
+      "archivos": [
+        "dashboard-inicio",
+        "dashboard-tickets",
+        "dashboard-avisos",
+        "dashboard-chats",
+        "dashboard-reservaciones",
+        "dashboard-asistente-ai",
+        "dashboard-estados-de-cuenta",
+        "dashboard-visitas",
+        "dashboard-acceso-frecuente",
+        "dashboard-emergencias",
+        "dashboard-llamadas",
+        "dashboard-unidades",
+        "dashboard-usuarios",
+        "dashboard-aprobar-usuarios",
+        "dashboard-areas",
+        "dashboard-mi-comunidad"
+      ]
     }
   ],
   "difuminar": {
-    "residente-informacion-personal": [[120, 1125, 380, 70]],
-    "operativo-menu": [[240, 1390, 600, 70]]
+    "residente-informacion-personal": [
+      [
+        120,
+        1125,
+        380,
+        70
+      ]
+    ],
+    "operativo-menu": [
+      [
+        240,
+        1390,
+        600,
+        70
+      ]
+    ],
+    "residente-onboarding-correo-escrito": [
+      [
+        170,
+        690,
+        800,
+        80
+      ]
+    ]
   }
 }
