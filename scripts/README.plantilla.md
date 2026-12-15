@@ -105,12 +105,26 @@ y para la app, el CLI de Limrun (`lim`) con `adb`.
 Para una versión nueva, usa carpetas nuevas (`capturas/AAAA-MM_v<versión>/…`, `mockups/AAAA-MM/`,
 `generados-ia/AAAA-MM/`): nunca reemplaces las anteriores.
 
+**Datos de ejemplo.** Para que las pantallas no salgan vacías, antes de capturar se crean datos
+ficticios en UAT y al terminar se deshacen: dashboard con
+`node --env-file=.env scripts/datos-demo-dashboard.mjs crear | deshacer`, app según
+`scripts/datos-demo-app.md` (flujos en `scripts/flujos-datos-demo/`, contactos con
+`scripts/contactos-demo.sh`). Los chats, las llamadas y las visitas del historial no se pueden borrar.
+
 ## Pendiente
 
-- **Onboarding, pre-registro y registro facial:** requieren una cuenta demo nueva en UAT; no se creó.
-  Siguen valiendo las de `screanshots munily/`.
-- **App de administradores:** las cuentas demo solo tienen perfil de residente en la app móvil;
-  no hay vistas de administrador que capturar.
-- **Contactos de FastPass:** el emulador no tiene contactos.
+- **Estado de cuenta «Mi comunidad»:** sigue sin información financiera; el dashboard no deja
+  cargarla.
+- **App de administradores:** la APK 2.55.1 no tiene modo administrador. La cuenta demo con rol
+  Administrador en el dashboard ve en la app la vista de residente; no hay pantallas de PQRS ni de
+  panel contable de administrador que capturar.
+- **Registro facial:** el PH demo no lo tiene activo («Información personal» solo trae foto, nombre
+  y teléfono).
+- **Primer ingreso:** sale una sola vez por cuenta y la cuenta nueva arranca en inglés; por eso los
+  términos, el avatar y el tutorial solo están en inglés. «Gracias por registrarte» del pre-registro
+  solo está en español.
+- **Errores de la app vistos al capturar:** la pantalla de pre-registro pendiente dice «nombre del
+  ph» en lugar del nombre del PH, y el tutorial del primer ingreso sale en español con los botones
+  en inglés.
 - **Botón de pánico:** no se toca porque dispara una alerta real.
 - En inglés, los contenidos que escribe el PH (comunicados, Bitácora del guarda) siguen en español.

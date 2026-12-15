@@ -7,7 +7,7 @@
     "munily_operativo": "2.55.1",
     "dashboard": "UAT, 15-dic-2026 (el dashboard no muestra número de versión)"
   },
-  "total": 160,
+  "total": 225,
   "archivos": [
     {
       "ruta": "capturas/2026-12_uat-2026-12-15/dashboard-admin/en/dashboard-acceso-frecuente_en.png",
@@ -439,6 +439,32 @@
       "entorno": "UAT, cuentas demo y PH de prueba"
     },
     {
+      "ruta": "capturas/2026-12_v2.55.1/app-residentes/en/residente-citofonia-llamar-operativo_en.png",
+      "tipo": "captura",
+      "plataforma": "android",
+      "app": "app-residentes",
+      "rol": "residente",
+      "modulo": "citofonia-llamar-operativo",
+      "idioma": "en",
+      "version": "2.55.1",
+      "fecha": "2026-12-15",
+      "origen": "captura",
+      "entorno": "UAT, cuentas demo y PH de prueba"
+    },
+    {
+      "ruta": "capturas/2026-12_v2.55.1/app-residentes/en/residente-comunicado-detalle_en.png",
+      "tipo": "captura",
+      "plataforma": "android",
+      "app": "app-residentes",
+      "rol": "residente",
+      "modulo": "comunicado-detalle",
+      "idioma": "en",
+      "version": "2.55.1",
+      "fecha": "2026-12-15",
+      "origen": "captura",
+      "entorno": "UAT, cuentas demo y PH de prueba"
+    },
+    {
       "ruta": "capturas/2026-12_v2.55.1/app-residentes/en/residente-comunicados_en.png",
       "tipo": "captura",
       "plataforma": "android",
@@ -491,6 +517,19 @@
       "entorno": "UAT, cuentas demo y PH de prueba"
     },
     {
+      "ruta": "capturas/2026-12_v2.55.1/app-residentes/en/residente-fastpass-contactos_en.png",
+      "tipo": "captura",
+      "plataforma": "android",
+      "app": "app-residentes",
+      "rol": "residente",
+      "modulo": "fastpass-contactos",
+      "idioma": "en",
+      "version": "2.55.1",
+      "fecha": "2026-12-15",
+      "origen": "captura",
+      "entorno": "UAT, cuentas demo y PH de prueba"
+    },
+    {
       "ruta": "capturas/2026-12_v2.55.1/app-residentes/en/residente-fastpass-datos-de-ingreso_en.png",
       "tipo": "captura",
       "plataforma": "android",
@@ -530,6 +569,32 @@
       "entorno": "UAT, cuentas demo y PH de prueba"
     },
     {
+      "ruta": "capturas/2026-12_v2.55.1/app-residentes/en/residente-mensajes-chat-guarda_en.png",
+      "tipo": "captura",
+      "plataforma": "android",
+      "app": "app-residentes",
+      "rol": "residente",
+      "modulo": "mensajes-chat-guarda",
+      "idioma": "en",
+      "version": "2.55.1",
+      "fecha": "2026-12-15",
+      "origen": "captura",
+      "entorno": "UAT, cuentas demo y PH de prueba"
+    },
+    {
+      "ruta": "capturas/2026-12_v2.55.1/app-residentes/en/residente-mensajes-chat_en.png",
+      "tipo": "captura",
+      "plataforma": "android",
+      "app": "app-residentes",
+      "rol": "residente",
+      "modulo": "mensajes-chat",
+      "idioma": "en",
+      "version": "2.55.1",
+      "fecha": "2026-12-15",
+      "origen": "captura",
+      "entorno": "UAT, cuentas demo y PH de prueba"
+    },
+    {
       "ruta": "capturas/2026-12_v2.55.1/app-residentes/en/residente-mensajes_en.png",
       "tipo": "captura",
       "plataforma": "android",
@@ -549,6 +614,123 @@
       "app": "app-residentes",
       "rol": "residente",
       "modulo": "menu",
+      "idioma": "en",
+      "version": "2.55.1",
+      "fecha": "2026-12-15",
+      "origen": "captura",
+      "entorno": "UAT, cuentas demo y PH de prueba"
+    },
+    {
+      "ruta": "capturas/2026-12_v2.55.1/app-residentes/en/residente-onboarding-bienvenida_en.png",
+      "tipo": "captura",
+      "plataforma": "android",
+      "app": "app-residentes",
+      "rol": "residente",
+      "modulo": "onboarding-bienvenida",
+      "idioma": "en",
+      "version": "2.55.1",
+      "fecha": "2026-12-15",
+      "origen": "captura",
+      "entorno": "UAT, cuentas demo y PH de prueba"
+    },
+    {
+      "ruta": "capturas/2026-12_v2.55.1/app-residentes/en/residente-onboarding-codigo-edificio_en.png",
+      "tipo": "captura",
+      "plataforma": "android",
+      "app": "app-residentes",
+      "rol": "residente",
+      "modulo": "onboarding-codigo-edificio",
+      "idioma": "en",
+      "version": "2.55.1",
+      "fecha": "2026-12-15",
+      "origen": "captura",
+      "entorno": "UAT, cuentas demo y PH de prueba"
+    },
+    {
+      "ruta": "capturas/2026-12_v2.55.1/app-residentes/en/residente-onboarding-codigo-escrito_en.png",
+      "tipo": "captura",
+      "plataforma": "android",
+      "app": "app-residentes",
+      "rol": "residente",
+      "modulo": "onboarding-codigo-escrito",
+      "idioma": "en",
+      "version": "2.55.1",
+      "fecha": "2026-12-15",
+      "origen": "captura",
+      "entorno": "UAT, cuentas demo y PH de prueba"
+    },
+    {
+      "ruta": "capturas/2026-12_v2.55.1/app-residentes/en/residente-onboarding-correo-escrito_en.png",
+      "tipo": "captura",
+      "plataforma": "android",
+      "app": "app-residentes",
+      "rol": "residente",
+      "modulo": "onboarding-correo-escrito",
+      "idioma": "en",
+      "version": "2.55.1",
+      "fecha": "2026-12-15",
+      "origen": "captura",
+      "entorno": "UAT, cuentas demo y PH de prueba"
+    },
+    {
+      "ruta": "capturas/2026-12_v2.55.1/app-residentes/en/residente-onboarding-correo_en.png",
+      "tipo": "captura",
+      "plataforma": "android",
+      "app": "app-residentes",
+      "rol": "residente",
+      "modulo": "onboarding-correo",
+      "idioma": "en",
+      "version": "2.55.1",
+      "fecha": "2026-12-15",
+      "origen": "captura",
+      "entorno": "UAT, cuentas demo y PH de prueba"
+    },
+    {
+      "ruta": "capturas/2026-12_v2.55.1/app-residentes/en/residente-onboarding-datos-llenos_en.png",
+      "tipo": "captura",
+      "plataforma": "android",
+      "app": "app-residentes",
+      "rol": "residente",
+      "modulo": "onboarding-datos-llenos",
+      "idioma": "en",
+      "version": "2.55.1",
+      "fecha": "2026-12-15",
+      "origen": "captura",
+      "entorno": "UAT, cuentas demo y PH de prueba"
+    },
+    {
+      "ruta": "capturas/2026-12_v2.55.1/app-residentes/en/residente-onboarding-datos-personales_en.png",
+      "tipo": "captura",
+      "plataforma": "android",
+      "app": "app-residentes",
+      "rol": "residente",
+      "modulo": "onboarding-datos-personales",
+      "idioma": "en",
+      "version": "2.55.1",
+      "fecha": "2026-12-15",
+      "origen": "captura",
+      "entorno": "UAT, cuentas demo y PH de prueba"
+    },
+    {
+      "ruta": "capturas/2026-12_v2.55.1/app-residentes/en/residente-onboarding-pendiente_en.png",
+      "tipo": "captura",
+      "plataforma": "android",
+      "app": "app-residentes",
+      "rol": "residente",
+      "modulo": "onboarding-pendiente",
+      "idioma": "en",
+      "version": "2.55.1",
+      "fecha": "2026-12-15",
+      "origen": "captura",
+      "entorno": "UAT, cuentas demo y PH de prueba"
+    },
+    {
+      "ruta": "capturas/2026-12_v2.55.1/app-residentes/en/residente-onboarding-unidad_en.png",
+      "tipo": "captura",
+      "plataforma": "android",
+      "app": "app-residentes",
+      "rol": "residente",
+      "modulo": "onboarding-unidad",
       "idioma": "en",
       "version": "2.55.1",
       "fecha": "2026-12-15",
@@ -582,6 +764,149 @@
       "entorno": "UAT, cuentas demo y PH de prueba"
     },
     {
+      "ruta": "capturas/2026-12_v2.55.1/app-residentes/en/residente-primer-ingreso-avatar-elegido_en.png",
+      "tipo": "captura",
+      "plataforma": "android",
+      "app": "app-residentes",
+      "rol": "residente",
+      "modulo": "primer-ingreso-avatar-elegido",
+      "idioma": "en",
+      "version": "2.55.1",
+      "fecha": "2026-12-15",
+      "origen": "captura",
+      "entorno": "UAT, cuentas demo y PH de prueba"
+    },
+    {
+      "ruta": "capturas/2026-12_v2.55.1/app-residentes/en/residente-primer-ingreso-avatar_en.png",
+      "tipo": "captura",
+      "plataforma": "android",
+      "app": "app-residentes",
+      "rol": "residente",
+      "modulo": "primer-ingreso-avatar",
+      "idioma": "en",
+      "version": "2.55.1",
+      "fecha": "2026-12-15",
+      "origen": "captura",
+      "entorno": "UAT, cuentas demo y PH de prueba"
+    },
+    {
+      "ruta": "capturas/2026-12_v2.55.1/app-residentes/en/residente-primer-ingreso-datos-llenos_en.png",
+      "tipo": "captura",
+      "plataforma": "android",
+      "app": "app-residentes",
+      "rol": "residente",
+      "modulo": "primer-ingreso-datos-llenos",
+      "idioma": "en",
+      "version": "2.55.1",
+      "fecha": "2026-12-15",
+      "origen": "captura",
+      "entorno": "UAT, cuentas demo y PH de prueba"
+    },
+    {
+      "ruta": "capturas/2026-12_v2.55.1/app-residentes/en/residente-primer-ingreso-datos-personales_en.png",
+      "tipo": "captura",
+      "plataforma": "android",
+      "app": "app-residentes",
+      "rol": "residente",
+      "modulo": "primer-ingreso-datos-personales",
+      "idioma": "en",
+      "version": "2.55.1",
+      "fecha": "2026-12-15",
+      "origen": "captura",
+      "entorno": "UAT, cuentas demo y PH de prueba"
+    },
+    {
+      "ruta": "capturas/2026-12_v2.55.1/app-residentes/en/residente-primer-ingreso-datos_en.png",
+      "tipo": "captura",
+      "plataforma": "android",
+      "app": "app-residentes",
+      "rol": "residente",
+      "modulo": "primer-ingreso-datos",
+      "idioma": "en",
+      "version": "2.55.1",
+      "fecha": "2026-12-15",
+      "origen": "captura",
+      "entorno": "UAT, cuentas demo y PH de prueba"
+    },
+    {
+      "ruta": "capturas/2026-12_v2.55.1/app-residentes/en/residente-primer-ingreso-inicio_en.png",
+      "tipo": "captura",
+      "plataforma": "android",
+      "app": "app-residentes",
+      "rol": "residente",
+      "modulo": "primer-ingreso-inicio",
+      "idioma": "en",
+      "version": "2.55.1",
+      "fecha": "2026-12-15",
+      "origen": "captura",
+      "entorno": "UAT, cuentas demo y PH de prueba"
+    },
+    {
+      "ruta": "capturas/2026-12_v2.55.1/app-residentes/en/residente-primer-ingreso-terminos_en.png",
+      "tipo": "captura",
+      "plataforma": "android",
+      "app": "app-residentes",
+      "rol": "residente",
+      "modulo": "primer-ingreso-terminos",
+      "idioma": "en",
+      "version": "2.55.1",
+      "fecha": "2026-12-15",
+      "origen": "captura",
+      "entorno": "UAT, cuentas demo y PH de prueba"
+    },
+    {
+      "ruta": "capturas/2026-12_v2.55.1/app-residentes/en/residente-primer-ingreso-tutorial-1_en.png",
+      "tipo": "captura",
+      "plataforma": "android",
+      "app": "app-residentes",
+      "rol": "residente",
+      "modulo": "primer-ingreso-tutorial-1",
+      "idioma": "en",
+      "version": "2.55.1",
+      "fecha": "2026-12-15",
+      "origen": "captura",
+      "entorno": "UAT, cuentas demo y PH de prueba"
+    },
+    {
+      "ruta": "capturas/2026-12_v2.55.1/app-residentes/en/residente-primer-ingreso-tutorial-2_en.png",
+      "tipo": "captura",
+      "plataforma": "android",
+      "app": "app-residentes",
+      "rol": "residente",
+      "modulo": "primer-ingreso-tutorial-2",
+      "idioma": "en",
+      "version": "2.55.1",
+      "fecha": "2026-12-15",
+      "origen": "captura",
+      "entorno": "UAT, cuentas demo y PH de prueba"
+    },
+    {
+      "ruta": "capturas/2026-12_v2.55.1/app-residentes/en/residente-primer-ingreso-tutorial-3_en.png",
+      "tipo": "captura",
+      "plataforma": "android",
+      "app": "app-residentes",
+      "rol": "residente",
+      "modulo": "primer-ingreso-tutorial-3",
+      "idioma": "en",
+      "version": "2.55.1",
+      "fecha": "2026-12-15",
+      "origen": "captura",
+      "entorno": "UAT, cuentas demo y PH de prueba"
+    },
+    {
+      "ruta": "capturas/2026-12_v2.55.1/app-residentes/en/residente-primer-ingreso-tutorial-4_en.png",
+      "tipo": "captura",
+      "plataforma": "android",
+      "app": "app-residentes",
+      "rol": "residente",
+      "modulo": "primer-ingreso-tutorial-4",
+      "idioma": "en",
+      "version": "2.55.1",
+      "fecha": "2026-12-15",
+      "origen": "captura",
+      "entorno": "UAT, cuentas demo y PH de prueba"
+    },
+    {
       "ruta": "capturas/2026-12_v2.55.1/app-residentes/en/residente-reservas-areas_en.png",
       "tipo": "captura",
       "plataforma": "android",
@@ -601,6 +926,58 @@
       "app": "app-residentes",
       "rol": "residente",
       "modulo": "reservas-condiciones-area",
+      "idioma": "en",
+      "version": "2.55.1",
+      "fecha": "2026-12-15",
+      "origen": "captura",
+      "entorno": "UAT, cuentas demo y PH de prueba"
+    },
+    {
+      "ruta": "capturas/2026-12_v2.55.1/app-residentes/en/residente-reservas-mis-reservas_en.png",
+      "tipo": "captura",
+      "plataforma": "android",
+      "app": "app-residentes",
+      "rol": "residente",
+      "modulo": "reservas-mis-reservas",
+      "idioma": "en",
+      "version": "2.55.1",
+      "fecha": "2026-12-15",
+      "origen": "captura",
+      "entorno": "UAT, cuentas demo y PH de prueba"
+    },
+    {
+      "ruta": "capturas/2026-12_v2.55.1/app-residentes/en/residente-visita-detalle_en.png",
+      "tipo": "captura",
+      "plataforma": "android",
+      "app": "app-residentes",
+      "rol": "residente",
+      "modulo": "visita-detalle",
+      "idioma": "en",
+      "version": "2.55.1",
+      "fecha": "2026-12-15",
+      "origen": "captura",
+      "entorno": "UAT, cuentas demo y PH de prueba"
+    },
+    {
+      "ruta": "capturas/2026-12_v2.55.1/app-residentes/en/residente-visitas-frecuentes_en.png",
+      "tipo": "captura",
+      "plataforma": "android",
+      "app": "app-residentes",
+      "rol": "residente",
+      "modulo": "visitas-frecuentes",
+      "idioma": "en",
+      "version": "2.55.1",
+      "fecha": "2026-12-15",
+      "origen": "captura",
+      "entorno": "UAT, cuentas demo y PH de prueba"
+    },
+    {
+      "ruta": "capturas/2026-12_v2.55.1/app-residentes/en/residente-visitas-historial_en.png",
+      "tipo": "captura",
+      "plataforma": "android",
+      "app": "app-residentes",
+      "rol": "residente",
+      "modulo": "visitas-historial",
       "idioma": "en",
       "version": "2.55.1",
       "fecha": "2026-12-15",
@@ -725,6 +1102,19 @@
       "entorno": "UAT, cuentas demo y PH de prueba"
     },
     {
+      "ruta": "capturas/2026-12_v2.55.1/app-residentes/es/residente-fastpass-contactos_es.png",
+      "tipo": "captura",
+      "plataforma": "android",
+      "app": "app-residentes",
+      "rol": "residente",
+      "modulo": "fastpass-contactos",
+      "idioma": "es",
+      "version": "2.55.1",
+      "fecha": "2026-12-15",
+      "origen": "captura",
+      "entorno": "UAT, cuentas demo y PH de prueba"
+    },
+    {
       "ruta": "capturas/2026-12_v2.55.1/app-residentes/es/residente-fastpass-datos-de-ingreso_es.png",
       "tipo": "captura",
       "plataforma": "android",
@@ -783,6 +1173,19 @@
       "app": "app-residentes",
       "rol": "residente",
       "modulo": "inicio",
+      "idioma": "es",
+      "version": "2.55.1",
+      "fecha": "2026-12-15",
+      "origen": "captura",
+      "entorno": "UAT, cuentas demo y PH de prueba"
+    },
+    {
+      "ruta": "capturas/2026-12_v2.55.1/app-residentes/es/residente-mensajes-chat-guarda_es.png",
+      "tipo": "captura",
+      "plataforma": "android",
+      "app": "app-residentes",
+      "rol": "residente",
+      "modulo": "mensajes-chat-guarda",
       "idioma": "es",
       "version": "2.55.1",
       "fecha": "2026-12-15",
@@ -855,6 +1258,136 @@
       "entorno": "UAT, cuentas demo y PH de prueba"
     },
     {
+      "ruta": "capturas/2026-12_v2.55.1/app-residentes/es/residente-onboarding-bienvenida_es.png",
+      "tipo": "captura",
+      "plataforma": "android",
+      "app": "app-residentes",
+      "rol": "residente",
+      "modulo": "onboarding-bienvenida",
+      "idioma": "es",
+      "version": "2.55.1",
+      "fecha": "2026-12-15",
+      "origen": "captura",
+      "entorno": "UAT, cuentas demo y PH de prueba"
+    },
+    {
+      "ruta": "capturas/2026-12_v2.55.1/app-residentes/es/residente-onboarding-codigo-edificio_es.png",
+      "tipo": "captura",
+      "plataforma": "android",
+      "app": "app-residentes",
+      "rol": "residente",
+      "modulo": "onboarding-codigo-edificio",
+      "idioma": "es",
+      "version": "2.55.1",
+      "fecha": "2026-12-15",
+      "origen": "captura",
+      "entorno": "UAT, cuentas demo y PH de prueba"
+    },
+    {
+      "ruta": "capturas/2026-12_v2.55.1/app-residentes/es/residente-onboarding-codigo-escrito_es.png",
+      "tipo": "captura",
+      "plataforma": "android",
+      "app": "app-residentes",
+      "rol": "residente",
+      "modulo": "onboarding-codigo-escrito",
+      "idioma": "es",
+      "version": "2.55.1",
+      "fecha": "2026-12-15",
+      "origen": "captura",
+      "entorno": "UAT, cuentas demo y PH de prueba"
+    },
+    {
+      "ruta": "capturas/2026-12_v2.55.1/app-residentes/es/residente-onboarding-correo-escrito_es.png",
+      "tipo": "captura",
+      "plataforma": "android",
+      "app": "app-residentes",
+      "rol": "residente",
+      "modulo": "onboarding-correo-escrito",
+      "idioma": "es",
+      "version": "2.55.1",
+      "fecha": "2026-12-15",
+      "origen": "captura",
+      "entorno": "UAT, cuentas demo y PH de prueba"
+    },
+    {
+      "ruta": "capturas/2026-12_v2.55.1/app-residentes/es/residente-onboarding-correo_es.png",
+      "tipo": "captura",
+      "plataforma": "android",
+      "app": "app-residentes",
+      "rol": "residente",
+      "modulo": "onboarding-correo",
+      "idioma": "es",
+      "version": "2.55.1",
+      "fecha": "2026-12-15",
+      "origen": "captura",
+      "entorno": "UAT, cuentas demo y PH de prueba"
+    },
+    {
+      "ruta": "capturas/2026-12_v2.55.1/app-residentes/es/residente-onboarding-datos-llenos_es.png",
+      "tipo": "captura",
+      "plataforma": "android",
+      "app": "app-residentes",
+      "rol": "residente",
+      "modulo": "onboarding-datos-llenos",
+      "idioma": "es",
+      "version": "2.55.1",
+      "fecha": "2026-12-15",
+      "origen": "captura",
+      "entorno": "UAT, cuentas demo y PH de prueba"
+    },
+    {
+      "ruta": "capturas/2026-12_v2.55.1/app-residentes/es/residente-onboarding-datos-personales_es.png",
+      "tipo": "captura",
+      "plataforma": "android",
+      "app": "app-residentes",
+      "rol": "residente",
+      "modulo": "onboarding-datos-personales",
+      "idioma": "es",
+      "version": "2.55.1",
+      "fecha": "2026-12-15",
+      "origen": "captura",
+      "entorno": "UAT, cuentas demo y PH de prueba"
+    },
+    {
+      "ruta": "capturas/2026-12_v2.55.1/app-residentes/es/residente-onboarding-gracias_es.png",
+      "tipo": "captura",
+      "plataforma": "android",
+      "app": "app-residentes",
+      "rol": "residente",
+      "modulo": "onboarding-gracias",
+      "idioma": "es",
+      "version": "2.55.1",
+      "fecha": "2026-12-15",
+      "origen": "captura",
+      "entorno": "UAT, cuentas demo y PH de prueba"
+    },
+    {
+      "ruta": "capturas/2026-12_v2.55.1/app-residentes/es/residente-onboarding-pendiente_es.png",
+      "tipo": "captura",
+      "plataforma": "android",
+      "app": "app-residentes",
+      "rol": "residente",
+      "modulo": "onboarding-pendiente",
+      "idioma": "es",
+      "version": "2.55.1",
+      "fecha": "2026-12-15",
+      "origen": "captura",
+      "entorno": "UAT, cuentas demo y PH de prueba"
+    },
+    {
+      "ruta": "capturas/2026-12_v2.55.1/app-residentes/es/residente-onboarding-unidad_es.png",
+      "tipo": "captura",
+      "plataforma": "android",
+      "app": "app-residentes",
+      "rol": "residente",
+      "modulo": "onboarding-unidad",
+      "idioma": "es",
+      "version": "2.55.1",
+      "fecha": "2026-12-15",
+      "origen": "captura",
+      "entorno": "UAT, cuentas demo y PH de prueba"
+    },
+    {
       "ruta": "capturas/2026-12_v2.55.1/app-residentes/es/residente-pqrs-crear_es.png",
       "tipo": "captura",
       "plataforma": "android",
@@ -874,6 +1407,32 @@
       "app": "app-residentes",
       "rol": "residente",
       "modulo": "pqrs",
+      "idioma": "es",
+      "version": "2.55.1",
+      "fecha": "2026-12-15",
+      "origen": "captura",
+      "entorno": "UAT, cuentas demo y PH de prueba"
+    },
+    {
+      "ruta": "capturas/2026-12_v2.55.1/app-residentes/es/residente-primer-ingreso-datos-personales_es.png",
+      "tipo": "captura",
+      "plataforma": "android",
+      "app": "app-residentes",
+      "rol": "residente",
+      "modulo": "primer-ingreso-datos-personales",
+      "idioma": "es",
+      "version": "2.55.1",
+      "fecha": "2026-12-15",
+      "origen": "captura",
+      "entorno": "UAT, cuentas demo y PH de prueba"
+    },
+    {
+      "ruta": "capturas/2026-12_v2.55.1/app-residentes/es/residente-primer-ingreso-inicio_es.png",
+      "tipo": "captura",
+      "plataforma": "android",
+      "app": "app-residentes",
+      "rol": "residente",
+      "modulo": "primer-ingreso-inicio",
       "idioma": "es",
       "version": "2.55.1",
       "fecha": "2026-12-15",
@@ -913,6 +1472,19 @@
       "app": "app-residentes",
       "rol": "residente",
       "modulo": "reservas-mis-reservas",
+      "idioma": "es",
+      "version": "2.55.1",
+      "fecha": "2026-12-15",
+      "origen": "captura",
+      "entorno": "UAT, cuentas demo y PH de prueba"
+    },
+    {
+      "ruta": "capturas/2026-12_v2.55.1/app-residentes/es/residente-visita-detalle_es.png",
+      "tipo": "captura",
+      "plataforma": "android",
+      "app": "app-residentes",
+      "rol": "residente",
+      "modulo": "visita-detalle",
       "idioma": "es",
       "version": "2.55.1",
       "fecha": "2026-12-15",
@@ -985,12 +1557,51 @@
       "entorno": "UAT, cuentas demo y PH de prueba"
     },
     {
+      "ruta": "capturas/2026-12_v2.55.1/munily-operativo/en/operativo-chat-conversacion_en.png",
+      "tipo": "captura",
+      "plataforma": "android",
+      "app": "munily-operativo",
+      "rol": "operativo",
+      "modulo": "chat-conversacion",
+      "idioma": "en",
+      "version": "2.55.1",
+      "fecha": "2026-12-15",
+      "origen": "captura",
+      "entorno": "UAT, cuentas demo y PH de prueba"
+    },
+    {
       "ruta": "capturas/2026-12_v2.55.1/munily-operativo/en/operativo-chats_en.png",
       "tipo": "captura",
       "plataforma": "android",
       "app": "munily-operativo",
       "rol": "operativo",
       "modulo": "chats",
+      "idioma": "en",
+      "version": "2.55.1",
+      "fecha": "2026-12-15",
+      "origen": "captura",
+      "entorno": "UAT, cuentas demo y PH de prueba"
+    },
+    {
+      "ruta": "capturas/2026-12_v2.55.1/munily-operativo/en/operativo-citofonia-contactos_en.png",
+      "tipo": "captura",
+      "plataforma": "android",
+      "app": "munily-operativo",
+      "rol": "operativo",
+      "modulo": "citofonia-contactos",
+      "idioma": "en",
+      "version": "2.55.1",
+      "fecha": "2026-12-15",
+      "origen": "captura",
+      "entorno": "UAT, cuentas demo y PH de prueba"
+    },
+    {
+      "ruta": "capturas/2026-12_v2.55.1/munily-operativo/en/operativo-citofonia-historial_en.png",
+      "tipo": "captura",
+      "plataforma": "android",
+      "app": "munily-operativo",
+      "rol": "operativo",
+      "modulo": "citofonia-historial",
       "idioma": "en",
       "version": "2.55.1",
       "fecha": "2026-12-15",
@@ -1050,6 +1661,19 @@
       "entorno": "UAT, cuentas demo y PH de prueba"
     },
     {
+      "ruta": "capturas/2026-12_v2.55.1/munily-operativo/en/operativo-visita-detalle_en.png",
+      "tipo": "captura",
+      "plataforma": "android",
+      "app": "munily-operativo",
+      "rol": "operativo",
+      "modulo": "visita-detalle",
+      "idioma": "en",
+      "version": "2.55.1",
+      "fecha": "2026-12-15",
+      "origen": "captura",
+      "entorno": "UAT, cuentas demo y PH de prueba"
+    },
+    {
       "ruta": "capturas/2026-12_v2.55.1/munily-operativo/en/operativo-visitas-historial_en.png",
       "tipo": "captura",
       "plataforma": "android",
@@ -1089,12 +1713,51 @@
       "entorno": "UAT, cuentas demo y PH de prueba"
     },
     {
+      "ruta": "capturas/2026-12_v2.55.1/munily-operativo/es/operativo-chat-conversacion_es.png",
+      "tipo": "captura",
+      "plataforma": "android",
+      "app": "munily-operativo",
+      "rol": "operativo",
+      "modulo": "chat-conversacion",
+      "idioma": "es",
+      "version": "2.55.1",
+      "fecha": "2026-12-15",
+      "origen": "captura",
+      "entorno": "UAT, cuentas demo y PH de prueba"
+    },
+    {
       "ruta": "capturas/2026-12_v2.55.1/munily-operativo/es/operativo-chats_es.png",
       "tipo": "captura",
       "plataforma": "android",
       "app": "munily-operativo",
       "rol": "operativo",
       "modulo": "chats",
+      "idioma": "es",
+      "version": "2.55.1",
+      "fecha": "2026-12-15",
+      "origen": "captura",
+      "entorno": "UAT, cuentas demo y PH de prueba"
+    },
+    {
+      "ruta": "capturas/2026-12_v2.55.1/munily-operativo/es/operativo-citofonia-contactos_es.png",
+      "tipo": "captura",
+      "plataforma": "android",
+      "app": "munily-operativo",
+      "rol": "operativo",
+      "modulo": "citofonia-contactos",
+      "idioma": "es",
+      "version": "2.55.1",
+      "fecha": "2026-12-15",
+      "origen": "captura",
+      "entorno": "UAT, cuentas demo y PH de prueba"
+    },
+    {
+      "ruta": "capturas/2026-12_v2.55.1/munily-operativo/es/operativo-citofonia-historial_es.png",
+      "tipo": "captura",
+      "plataforma": "android",
+      "app": "munily-operativo",
+      "rol": "operativo",
+      "modulo": "citofonia-historial",
       "idioma": "es",
       "version": "2.55.1",
       "fecha": "2026-12-15",
@@ -1154,6 +1817,19 @@
       "entorno": "UAT, cuentas demo y PH de prueba"
     },
     {
+      "ruta": "capturas/2026-12_v2.55.1/munily-operativo/es/operativo-visita-detalle_es.png",
+      "tipo": "captura",
+      "plataforma": "android",
+      "app": "munily-operativo",
+      "rol": "operativo",
+      "modulo": "visita-detalle",
+      "idioma": "es",
+      "version": "2.55.1",
+      "fecha": "2026-12-15",
+      "origen": "captura",
+      "entorno": "UAT, cuentas demo y PH de prueba"
+    },
+    {
       "ruta": "capturas/2026-12_v2.55.1/munily-operativo/es/operativo-visitas-historial_es.png",
       "tipo": "captura",
       "plataforma": "android",
@@ -1194,6 +1870,60 @@
       "capturas": [
         "capturas/2026-12_uat-2026-12-15/dashboard-admin/es/dashboard-asistente-ai_es.png",
         "capturas/2026-12_v2.55.1/app-residentes/es/residente-mensajes_es.png"
+      ],
+      "tamano": "2400x1500"
+    },
+    {
+      "ruta": "mockups/2026-12/administrador-avisos-laptop-celular_es.png",
+      "webp": "mockups/2026-12/administrador-avisos-laptop-celular_es.webp",
+      "tipo": "mockup",
+      "formato": "laptop-celular",
+      "plataforma": "web + android",
+      "rol": "administrador",
+      "modulo": "avisos",
+      "idioma": "es",
+      "version": "dashboard UAT, 15-dic-2026 (el dashboard no muestra número de versión); app 2.55.1",
+      "fecha": "2026-12-15",
+      "origen": "mockup",
+      "capturas": [
+        "capturas/2026-12_uat-2026-12-15/dashboard-admin/es/dashboard-avisos_es.png",
+        "capturas/2026-12_v2.55.1/app-residentes/es/residente-comunicado-detalle_es.png"
+      ],
+      "tamano": "2400x1500"
+    },
+    {
+      "ruta": "mockups/2026-12/administrador-chats-laptop-celular_en.png",
+      "webp": "mockups/2026-12/administrador-chats-laptop-celular_en.webp",
+      "tipo": "mockup",
+      "formato": "laptop-celular",
+      "plataforma": "web + android",
+      "rol": "administrador",
+      "modulo": "chats",
+      "idioma": "en",
+      "version": "dashboard UAT, 15-dic-2026 (el dashboard no muestra número de versión); app 2.55.1",
+      "fecha": "2026-12-15",
+      "origen": "mockup",
+      "capturas": [
+        "capturas/2026-12_uat-2026-12-15/dashboard-admin/en/dashboard-chats_en.png",
+        "capturas/2026-12_v2.55.1/app-residentes/en/residente-mensajes-chat_en.png"
+      ],
+      "tamano": "2400x1500"
+    },
+    {
+      "ruta": "mockups/2026-12/administrador-chats-laptop-celular_es.png",
+      "webp": "mockups/2026-12/administrador-chats-laptop-celular_es.webp",
+      "tipo": "mockup",
+      "formato": "laptop-celular",
+      "plataforma": "web + android",
+      "rol": "administrador",
+      "modulo": "chats",
+      "idioma": "es",
+      "version": "dashboard UAT, 15-dic-2026 (el dashboard no muestra número de versión); app 2.55.1",
+      "fecha": "2026-12-15",
+      "origen": "mockup",
+      "capturas": [
+        "capturas/2026-12_uat-2026-12-15/dashboard-admin/es/dashboard-chats_es.png",
+        "capturas/2026-12_v2.55.1/app-residentes/es/residente-mensajes-chat_es.png"
       ],
       "tamano": "2400x1500"
     },
@@ -1265,7 +1995,7 @@
       "origen": "mockup",
       "capturas": [
         "capturas/2026-12_uat-2026-12-15/dashboard-admin/es/dashboard-reservaciones_es.png",
-        "capturas/2026-12_v2.55.1/app-residentes/es/residente-reservas-areas_es.png"
+        "capturas/2026-12_v2.55.1/app-residentes/es/residente-reservas-mis-reservas_es.png"
       ],
       "tamano": "2400x1500"
     },
@@ -1301,7 +2031,7 @@
       "origen": "mockup",
       "capturas": [
         "capturas/2026-12_uat-2026-12-15/dashboard-admin/es/dashboard-visitas_es.png",
-        "capturas/2026-12_v2.55.1/munily-operativo/es/operativo-inicio_es.png"
+        "capturas/2026-12_v2.55.1/munily-operativo/es/operativo-visitas-historial_es.png"
       ],
       "tamano": "2400x1500"
     },
@@ -1323,6 +2053,23 @@
       "tamano": "1300x1700"
     },
     {
+      "ruta": "mockups/2026-12/operativo-chat-conversacion-inclinado_es.png",
+      "webp": "mockups/2026-12/operativo-chat-conversacion-inclinado_es.webp",
+      "tipo": "mockup",
+      "formato": "inclinado",
+      "plataforma": "android",
+      "rol": "operativo",
+      "modulo": "chat-conversacion",
+      "idioma": "es",
+      "version": "2.55.1",
+      "fecha": "2026-12-15",
+      "origen": "mockup",
+      "capturas": [
+        "capturas/2026-12_v2.55.1/munily-operativo/es/operativo-chat-conversacion_es.png"
+      ],
+      "tamano": "1300x1700"
+    },
+    {
       "ruta": "mockups/2026-12/operativo-chats-solo_es.png",
       "webp": "mockups/2026-12/operativo-chats-solo_es.webp",
       "tipo": "mockup",
@@ -1336,6 +2083,23 @@
       "origen": "mockup",
       "capturas": [
         "capturas/2026-12_v2.55.1/munily-operativo/es/operativo-chats_es.png"
+      ],
+      "tamano": "900x1600"
+    },
+    {
+      "ruta": "mockups/2026-12/operativo-citofonia-historial-solo_es.png",
+      "webp": "mockups/2026-12/operativo-citofonia-historial-solo_es.webp",
+      "tipo": "mockup",
+      "formato": "solo",
+      "plataforma": "android",
+      "rol": "operativo",
+      "modulo": "citofonia-historial",
+      "idioma": "es",
+      "version": "2.55.1",
+      "fecha": "2026-12-15",
+      "origen": "mockup",
+      "capturas": [
+        "capturas/2026-12_v2.55.1/munily-operativo/es/operativo-citofonia-historial_es.png"
       ],
       "tamano": "900x1600"
     },
@@ -1510,6 +2274,40 @@
       "tamano": "1600x1600"
     },
     {
+      "ruta": "mockups/2026-12/residente-fastpass-contactos-inclinado_en.png",
+      "webp": "mockups/2026-12/residente-fastpass-contactos-inclinado_en.webp",
+      "tipo": "mockup",
+      "formato": "inclinado",
+      "plataforma": "android",
+      "rol": "residente",
+      "modulo": "fastpass-contactos",
+      "idioma": "en",
+      "version": "2.55.1",
+      "fecha": "2026-12-15",
+      "origen": "mockup",
+      "capturas": [
+        "capturas/2026-12_v2.55.1/app-residentes/en/residente-fastpass-contactos_en.png"
+      ],
+      "tamano": "1300x1700"
+    },
+    {
+      "ruta": "mockups/2026-12/residente-fastpass-contactos-inclinado_es.png",
+      "webp": "mockups/2026-12/residente-fastpass-contactos-inclinado_es.webp",
+      "tipo": "mockup",
+      "formato": "inclinado",
+      "plataforma": "android",
+      "rol": "residente",
+      "modulo": "fastpass-contactos",
+      "idioma": "es",
+      "version": "2.55.1",
+      "fecha": "2026-12-15",
+      "origen": "mockup",
+      "capturas": [
+        "capturas/2026-12_v2.55.1/app-residentes/es/residente-fastpass-contactos_es.png"
+      ],
+      "tamano": "1300x1700"
+    },
+    {
       "ruta": "mockups/2026-12/residente-fastpass-inclinado_es.png",
       "webp": "mockups/2026-12/residente-fastpass-inclinado_es.webp",
       "tipo": "mockup",
@@ -1561,6 +2359,23 @@
       "tamano": "1600x1600"
     },
     {
+      "ruta": "mockups/2026-12/residente-mensajes-chat-inclinado_es.png",
+      "webp": "mockups/2026-12/residente-mensajes-chat-inclinado_es.webp",
+      "tipo": "mockup",
+      "formato": "inclinado",
+      "plataforma": "android",
+      "rol": "residente",
+      "modulo": "mensajes-chat",
+      "idioma": "es",
+      "version": "2.55.1",
+      "fecha": "2026-12-15",
+      "origen": "mockup",
+      "capturas": [
+        "capturas/2026-12_v2.55.1/app-residentes/es/residente-mensajes-chat-guarda_es.png"
+      ],
+      "tamano": "1300x1700"
+    },
+    {
       "ruta": "mockups/2026-12/residente-mensajes-circulo_es.png",
       "webp": "mockups/2026-12/residente-mensajes-circulo_es.webp",
       "tipo": "mockup",
@@ -1593,6 +2408,40 @@
         "capturas/2026-12_v2.55.1/app-residentes/es/residente-menu_es.png"
       ],
       "tamano": "1300x1700"
+    },
+    {
+      "ruta": "mockups/2026-12/residente-onboarding-codigo-solo_es.png",
+      "webp": "mockups/2026-12/residente-onboarding-codigo-solo_es.webp",
+      "tipo": "mockup",
+      "formato": "solo",
+      "plataforma": "android",
+      "rol": "residente",
+      "modulo": "onboarding-codigo",
+      "idioma": "es",
+      "version": "2.55.1",
+      "fecha": "2026-12-15",
+      "origen": "mockup",
+      "capturas": [
+        "capturas/2026-12_v2.55.1/app-residentes/es/residente-onboarding-codigo-escrito_es.png"
+      ],
+      "tamano": "900x1600"
+    },
+    {
+      "ruta": "mockups/2026-12/residente-onboarding-gracias-solo_es.png",
+      "webp": "mockups/2026-12/residente-onboarding-gracias-solo_es.webp",
+      "tipo": "mockup",
+      "formato": "solo",
+      "plataforma": "android",
+      "rol": "residente",
+      "modulo": "onboarding-gracias",
+      "idioma": "es",
+      "version": "2.55.1",
+      "fecha": "2026-12-15",
+      "origen": "mockup",
+      "capturas": [
+        "capturas/2026-12_v2.55.1/app-residentes/es/residente-onboarding-gracias_es.png"
+      ],
+      "tamano": "900x1600"
     },
     {
       "ruta": "mockups/2026-12/residente-pqrs-circulo_es.png",
@@ -1646,6 +2495,23 @@
       "tamano": "1300x1700"
     },
     {
+      "ruta": "mockups/2026-12/residente-reservas-mis-reservas-solo_es.png",
+      "webp": "mockups/2026-12/residente-reservas-mis-reservas-solo_es.webp",
+      "tipo": "mockup",
+      "formato": "solo",
+      "plataforma": "android",
+      "rol": "residente",
+      "modulo": "reservas-mis-reservas",
+      "idioma": "es",
+      "version": "2.55.1",
+      "fecha": "2026-12-15",
+      "origen": "mockup",
+      "capturas": [
+        "capturas/2026-12_v2.55.1/app-residentes/es/residente-reservas-mis-reservas_es.png"
+      ],
+      "tamano": "900x1600"
+    },
+    {
       "ruta": "mockups/2026-12/residente-visitas-crear-solo_es.png",
       "webp": "mockups/2026-12/residente-visitas-crear-solo_es.webp",
       "tipo": "mockup",
@@ -1661,6 +2527,40 @@
         "capturas/2026-12_v2.55.1/app-residentes/es/residente-visitas-crear-menu_es.png"
       ],
       "tamano": "900x1600"
+    },
+    {
+      "ruta": "mockups/2026-12/residente-visitas-historial-circulo_en.png",
+      "webp": "mockups/2026-12/residente-visitas-historial-circulo_en.webp",
+      "tipo": "mockup",
+      "formato": "circulo",
+      "plataforma": "android",
+      "rol": "residente",
+      "modulo": "visitas-historial",
+      "idioma": "en",
+      "version": "2.55.1",
+      "fecha": "2026-12-15",
+      "origen": "mockup",
+      "capturas": [
+        "capturas/2026-12_v2.55.1/app-residentes/en/residente-visitas-historial_en.png"
+      ],
+      "tamano": "1600x1600"
+    },
+    {
+      "ruta": "mockups/2026-12/residente-visitas-historial-circulo_es.png",
+      "webp": "mockups/2026-12/residente-visitas-historial-circulo_es.webp",
+      "tipo": "mockup",
+      "formato": "circulo",
+      "plataforma": "android",
+      "rol": "residente",
+      "modulo": "visitas-historial",
+      "idioma": "es",
+      "version": "2.55.1",
+      "fecha": "2026-12-15",
+      "origen": "mockup",
+      "capturas": [
+        "capturas/2026-12_v2.55.1/app-residentes/es/residente-visitas-historial_es.png"
+      ],
+      "tamano": "1600x1600"
     },
     {
       "ruta": "generados-ia/2026-12/fondos/fondo-azul-capas.png",
