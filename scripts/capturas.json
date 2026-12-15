@@ -1,0 +1,40 @@
+{
+  "_nota": "Capturas que van al repo. origen = carpeta en tmp/ ({idioma} = es|en); archivos = nombre sin _idioma.png. difuminar = zonas [x, y, ancho, alto] en px de la captura con datos personales.",
+  "version_app": "2.55.1",
+  "version_operativo": "2.55.1",
+  "version_dashboard": "UAT, 15-dic-2026 (el dashboard no muestra número de versión)",
+  "grupos": [
+    {
+      "destino": "capturas/2026-12_v2.55.1/app-residentes",
+      "origen": "tmp/app/residente/{idioma}",
+      "plataforma": "android", "rol": "residente",
+      "idiomas": ["es"],
+      "archivos": ["residente-inicio", "residente-inicio-abajo", "residente-citofonia-llamar-operativo", "residente-visitas", "residente-visitas-frecuentes", "residente-visitas-historial", "residente-visitas-crear-menu", "residente-pqrs", "residente-pqrs-crear", "residente-menu", "residente-fastpass-datos-de-ingreso", "residente-delivery-proveedor", "residente-accesos-frecuentes", "residente-comunicados", "residente-comunicado-detalle", "residente-reservas-areas", "residente-reservas-condiciones-area", "residente-reservas-mis-reservas", "residente-mensajes", "residente-mensajes-chat", "residente-estado-de-cuenta", "residente-estado-de-cuenta-mi-comunidad", "residente-metodo-de-pago", "residente-informacion-personal", "residente-configuraciones", "residente-idioma", "residente-notificaciones"]
+    },
+    {
+      "destino": "capturas/2026-12_v2.55.1/app-residentes",
+      "origen": "tmp/app/residente/{idioma}",
+      "plataforma": "android", "rol": "residente",
+      "idiomas": ["en"],
+      "archivos": ["residente-inicio", "residente-inicio-abajo", "residente-visitas", "residente-pqrs", "residente-pqrs-crear", "residente-menu", "residente-fastpass-datos-de-ingreso", "residente-delivery-proveedor", "residente-accesos-frecuentes", "residente-comunicados", "residente-reservas-areas", "residente-reservas-condiciones-area", "residente-mensajes", "residente-estado-de-cuenta", "residente-configuraciones"]
+    },
+    {
+      "destino": "capturas/2026-12_v2.55.1/munily-operativo",
+      "origen": "tmp/app/operativo/{idioma}",
+      "plataforma": "android", "rol": "guarda",
+      "idiomas": ["es", "en"],
+      "archivos": ["operativo-inicio", "operativo-bitacora", "operativo-visitas", "operativo-visitas-historial", "operativo-citofonia", "operativo-chats", "operativo-menu", "operativo-comunicados"]
+    },
+    {
+      "destino": "capturas/2026-12_uat-2026-12-15/dashboard-admin",
+      "origen": "tmp/dashboard/{idioma}",
+      "plataforma": "web", "rol": "administrador",
+      "idiomas": ["es", "en"],
+      "archivos": ["dashboard-inicio", "dashboard-tickets", "dashboard-avisos", "dashboard-chats", "dashboard-reservaciones", "dashboard-asistente-ai", "dashboard-estados-de-cuenta", "dashboard-visitas", "dashboard-acceso-frecuente", "dashboard-emergencias", "dashboard-llamadas", "dashboard-unidades", "dashboard-usuarios", "dashboard-aprobar-usuarios", "dashboard-areas", "dashboard-mi-comunidad"]
+    }
+  ],
+  "difuminar": {
+    "residente-informacion-personal": [[120, 1125, 380, 70]],
+    "operativo-menu": [[240, 1390, 600, 70]]
+  }
+}

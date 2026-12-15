@@ -1,0 +1,195 @@
+{
+  "_nota": "Módulos del dashboard que captura scripts/capturar-dashboard.mjs. seccion = botón del acordeón que hay que abrir; boton = entrada del menú (alternativas en español e inglés). Menú de UAT (dic-2026): Inicio · Operativa (Tickets, Avisos, Chats, Reservaciones, Asistente AI) · Financiera (Estados de cuenta) · Seguridad (Visitas, Acceso frecuente, Emergencias, Llamadas) · Configuraciones (Unidades, Usuarios, Aprobar usuarios, Áreas, Mi comunidad, Integraciones).",
+  "_idioma_en": [
+    "English",
+    "Inglés"
+  ],
+  "modulos": [
+    {
+      "archivo": "dashboard-inicio",
+      "boton": [
+        "Inicio",
+        "Home"
+      ]
+    },
+    {
+      "archivo": "dashboard-tickets",
+      "seccion": [
+        "Operativa",
+        "Operations",
+        "Operational"
+      ],
+      "boton": [
+        "Tickets"
+      ]
+    },
+    {
+      "archivo": "dashboard-avisos",
+      "seccion": [
+        "Operativa",
+        "Operations",
+        "Operational"
+      ],
+      "boton": [
+        "Avisos",
+        "Announcements",
+        "Notices"
+      ]
+    },
+    {
+      "archivo": "dashboard-chats",
+      "seccion": [
+        "Operativa",
+        "Operations",
+        "Operational"
+      ],
+      "boton": [
+        "Chats",
+        "Chat"
+      ]
+    },
+    {
+      "archivo": "dashboard-reservaciones",
+      "seccion": [
+        "Operativa",
+        "Operations",
+        "Operational"
+      ],
+      "boton": [
+        "Reservaciones",
+        "Reservations",
+        "Bookings"
+      ]
+    },
+    {
+      "archivo": "dashboard-asistente-ai",
+      "seccion": [
+        "Operativa",
+        "Operations",
+        "Operational"
+      ],
+      "boton": [
+        "Asistente AI Nuevo",
+        "Asistente AI",
+        "AI Assistant New",
+        "AI Assistant"
+      ]
+    },
+    {
+      "archivo": "dashboard-estados-de-cuenta",
+      "seccion": [
+        "Financiera",
+        "Financial",
+        "Finance"
+      ],
+      "boton": [
+        "Estados de cuenta",
+        "Account statements",
+        "Statements"
+      ]
+    },
+    {
+      "archivo": "dashboard-visitas",
+      "seccion": [
+        "Seguridad",
+        "Security"
+      ],
+      "boton": [
+        "Visitas",
+        "Visits",
+        "Visitors"
+      ]
+    },
+    {
+      "archivo": "dashboard-acceso-frecuente",
+      "seccion": [
+        "Seguridad",
+        "Security"
+      ],
+      "boton": [
+        "Acceso frecuente",
+        "Frequent access",
+        "Frequent Access"
+      ]
+    },
+    {
+      "archivo": "dashboard-emergencias",
+      "seccion": [
+        "Seguridad",
+        "Security"
+      ],
+      "boton": [
+        "Emergencias",
+        "Emergencies"
+      ]
+    },
+    {
+      "archivo": "dashboard-llamadas",
+      "seccion": [
+        "Seguridad",
+        "Security"
+      ],
+      "boton": [
+        "Llamadas",
+        "Calls"
+      ]
+    },
+    {
+      "archivo": "dashboard-unidades",
+      "seccion": [
+        "Configuraciones",
+        "Settings"
+      ],
+      "boton": [
+        "Unidades",
+        "Units",
+        "Administrative"
+      ]
+    },
+    {
+      "archivo": "dashboard-usuarios",
+      "seccion": [
+        "Configuraciones",
+        "Settings"
+      ],
+      "boton": [
+        "Usuarios",
+        "Users"
+      ]
+    },
+    {
+      "archivo": "dashboard-aprobar-usuarios",
+      "seccion": [
+        "Configuraciones",
+        "Settings"
+      ],
+      "boton": [
+        "Aprobar usuarios",
+        "Approve users"
+      ]
+    },
+    {
+      "archivo": "dashboard-areas",
+      "seccion": [
+        "Configuraciones",
+        "Settings"
+      ],
+      "boton": [
+        "Áreas",
+        "Areas",
+        "Amenities"
+      ]
+    },
+    {
+      "archivo": "dashboard-mi-comunidad",
+      "seccion": [
+        "Configuraciones",
+        "Settings"
+      ],
+      "boton": [
+        "Mi comunidad",
+        "My community"
+      ]
+    }
+  ]
+}

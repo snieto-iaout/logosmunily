@@ -1,0 +1,38 @@
+{
+  "_nota": "Cada mockup se arma con capturas reales de capturas/. Recortes de tarjetas en píxeles de la captura (x1, y1, x2, y2), sobre 1080 × 2340. Formatos: circulo (celular sobre círculo azul con tarjetas flotantes), laptop-celular, inclinado y solo.",
+  "app": "capturas/2026-12_v2.55.1",
+  "dashboard": "capturas/2026-12_uat-2026-12-15/dashboard-admin",
+  "mockups": [
+    { "formato": "circulo", "rol": "residente", "modulo": "inicio", "idioma": "es", "captura": "app-residentes/es/residente-inicio_es.png", "tarjetas": [[56, 580, 1024, 1100], [56, 1800, 1024, 2130]] },
+    { "formato": "circulo", "rol": "residente", "modulo": "reservas-areas", "idioma": "es", "captura": "app-residentes/es/residente-reservas-areas_es.png", "tarjetas": [[30, 480, 1050, 760]] },
+    { "formato": "circulo", "rol": "residente", "modulo": "pqrs", "idioma": "es", "captura": "app-residentes/es/residente-pqrs_es.png", "tarjetas": [[45, 582, 1035, 889]] },
+    { "formato": "circulo", "rol": "residente", "modulo": "mensajes", "idioma": "es", "captura": "app-residentes/es/residente-mensajes_es.png", "tarjetas": [[90, 543, 990, 800]] },
+    { "formato": "circulo", "rol": "residente", "modulo": "estado-de-cuenta", "idioma": "es", "captura": "app-residentes/es/residente-estado-de-cuenta_es.png", "tarjetas": [[30, 500, 1050, 790], [45, 815, 1035, 1400]] },
+    { "formato": "circulo", "rol": "operativo", "modulo": "inicio", "idioma": "es", "captura": "munily-operativo/es/operativo-inicio_es.png", "tarjetas": [[68, 845, 1013, 1143], [68, 1177, 1013, 1585]] },
+    { "formato": "circulo", "rol": "residente", "modulo": "inicio", "idioma": "en", "captura": "app-residentes/en/residente-inicio_en.png", "tarjetas": [[56, 580, 1024, 1100], [56, 1800, 1024, 2130]] },
+    { "formato": "circulo", "rol": "operativo", "modulo": "inicio", "idioma": "en", "captura": "munily-operativo/en/operativo-inicio_en.png", "tarjetas": [[68, 845, 1013, 1143], [68, 1177, 1013, 1585]] },
+
+    { "formato": "inclinado", "rol": "residente", "modulo": "fastpass", "idioma": "es", "captura": "app-residentes/es/residente-fastpass-datos-de-ingreso_es.png" },
+    { "formato": "inclinado", "rol": "residente", "modulo": "reservas-condiciones-area", "idioma": "es", "captura": "app-residentes/es/residente-reservas-condiciones-area_es.png" },
+    { "formato": "inclinado", "rol": "residente", "modulo": "comunicado-detalle", "idioma": "es", "captura": "app-residentes/es/residente-comunicado-detalle_es.png" },
+    { "formato": "inclinado", "rol": "residente", "modulo": "delivery-proveedor", "idioma": "es", "captura": "app-residentes/es/residente-delivery-proveedor_es.png" },
+    { "formato": "inclinado", "rol": "residente", "modulo": "menu", "idioma": "es", "captura": "app-residentes/es/residente-menu_es.png" },
+    { "formato": "inclinado", "rol": "operativo", "modulo": "bitacora", "idioma": "es", "captura": "munily-operativo/es/operativo-bitacora_es.png" },
+    { "formato": "inclinado", "rol": "operativo", "modulo": "visitas-historial", "idioma": "es", "captura": "munily-operativo/es/operativo-visitas-historial_es.png" },
+
+    { "formato": "solo", "rol": "residente", "modulo": "visitas-crear", "idioma": "es", "captura": "app-residentes/es/residente-visitas-crear-menu_es.png" },
+    { "formato": "solo", "rol": "residente", "modulo": "comunicados", "idioma": "es", "captura": "app-residentes/es/residente-comunicados_es.png" },
+    { "formato": "solo", "rol": "residente", "modulo": "accesos-frecuentes", "idioma": "es", "captura": "app-residentes/es/residente-accesos-frecuentes_es.png" },
+    { "formato": "solo", "rol": "residente", "modulo": "configuraciones", "idioma": "es", "captura": "app-residentes/es/residente-configuraciones_es.png" },
+    { "formato": "solo", "rol": "operativo", "modulo": "citofonia", "idioma": "es", "captura": "munily-operativo/es/operativo-citofonia_es.png" },
+    { "formato": "solo", "rol": "operativo", "modulo": "chats", "idioma": "es", "captura": "munily-operativo/es/operativo-chats_es.png" },
+
+    { "formato": "laptop-celular", "rol": "administrador", "modulo": "inicio", "idioma": "es", "pantalla": "dashboard-inicio_es.png", "captura": "app-residentes/es/residente-inicio_es.png" },
+    { "formato": "laptop-celular", "rol": "administrador", "modulo": "tickets", "idioma": "es", "pantalla": "dashboard-tickets_es.png", "captura": "app-residentes/es/residente-pqrs_es.png" },
+    { "formato": "laptop-celular", "rol": "administrador", "modulo": "reservaciones", "idioma": "es", "pantalla": "dashboard-reservaciones_es.png", "captura": "app-residentes/es/residente-reservas-areas_es.png" },
+    { "formato": "laptop-celular", "rol": "administrador", "modulo": "visitas", "idioma": "es", "pantalla": "dashboard-visitas_es.png", "captura": "munily-operativo/es/operativo-inicio_es.png" },
+    { "formato": "laptop-celular", "rol": "administrador", "modulo": "asistente-ai", "idioma": "es", "pantalla": "dashboard-asistente-ai_es.png", "captura": "app-residentes/es/residente-mensajes_es.png" },
+    { "formato": "laptop-celular", "rol": "administrador", "modulo": "estados-de-cuenta", "idioma": "es", "pantalla": "dashboard-estados-de-cuenta_es.png", "captura": "app-residentes/es/residente-estado-de-cuenta_es.png" },
+    { "formato": "laptop-celular", "rol": "administrador", "modulo": "inicio", "idioma": "en", "pantalla": "dashboard-inicio_en.png", "captura": "app-residentes/en/residente-inicio_en.png" }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "_nota": "Qué genera scripts/generar-ia.mjs con el gateway nan. Íconos: módulos de la app y del dashboard (dic-2026) que no tienen ícono en 'ICONOS 3D Munily/'. Modelo y método elegidos tras la prueba de estilo del 15-dic-2026: flux-2-klein por /images/edits con 3 íconos del repo como referencia.",
+  "modelo": "flux-2-klein",
+  "referencias": [
+    "ICONOS 3D Munily/ticket.png",
+    "ICONOS 3D Munily/secure-shield 1.png",
+    "ICONOS 3D Munily/Gimnasio.png"
+  ],
+  "prompt_icono": "Create a new icon in exactly the same 3D style as the reference icons: glossy soft clay plastic, rounded friendly shapes, soft studio light from top-left, soft contact shadow, slight 3/4 view, centered single object, Munily palette: bright blue #3888E8, sky blue, white, warm orange #F09838 accents where the object allows, plain pure white background, no text, no letters, no numbers, no logos. The new icon is {objeto}.",
+  "prompt_ilustracion": "3D illustration in the same glossy soft clay plastic style as the reference icons, rounded friendly shapes, soft studio light from top-left, soft contact shadows, slight 3/4 view, isolated scene on a plain pure white background, Munily palette: bright blue #3888E8, sky blue, white, warm orange #F09838 accents, no text, no letters, no numbers, no logos, no screens with readable content. The scene shows {objeto}.",
+  "prompt_fondo": "Abstract background for a tech product, smooth glossy 3D soft shapes and gentle gradients in bright blue #3888E8, deep blue and sky blue with subtle warm orange #F09838 glow accents, soft studio lighting, lots of clean empty space in the center, minimal, no text, no letters, no logos, no objects. {objeto}",
+  "iconos": [
+    [
+      "asistente-ai",
+      "a friendly round robot assistant head with a chat speech bubble"
+    ],
+    [
+      "bitacora-de-registro",
+      "an open logbook notebook with a pen and a small shield badge"
+    ],
+    [
+      "entrega-de-puesto",
+      "a single big golden-orange key with a blue round key ring and a small circular swap arrow around it, shift handover (no hands, no people)"
+    ],
+    [
+      "reporta-novedad",
+      "a clipboard with an orange exclamation mark warning badge"
+    ],
+    [
+      "historial",
+      "a round clock with a circular arrow going backwards and a small list sheet"
+    ],
+    [
+      "configuraciones",
+      "a gear cog with a smaller gear"
+    ],
+    [
+      "notificaciones",
+      "a notification bell with a small orange dot"
+    ],
+    [
+      "centro-de-ayuda",
+      "a lifebuoy ring with a question mark speech bubble"
+    ],
+    [
+      "soporte-tecnico",
+      "a headset with microphone"
+    ],
+    [
+      "cambio-de-contrasena",
+      "a padlock with a key"
+    ],
+    [
+      "datos-personales",
+      "an identity card with a person silhouette"
+    ],
+    [
+      "metodo-de-pago",
+      "a credit card in front of a smartphone with a check mark"
+    ],
+    [
+      "estado-de-cuenta",
+      "a financial statement paper sheet with a bar chart and stacked coins"
+    ],
+    [
+      "pago-en-linea",
+      "a smartphone with a coin and a green-free blue check mark, online payment"
+    ],
+    [
+      "codigo-qr",
+      "a card with a generic QR code pattern"
+    ],
+    [
+      "escaner-qr",
+      "a smartphone scanning frame with corner brackets"
+    ],
+    [
+      "aprobar-usuarios",
+      "a person silhouette with a big check mark badge"
+    ],
+    [
+      "unidades",
+      "an apartment front door with a small blank plate"
+    ],
+    [
+      "calendario-reservas",
+      "a desk calendar with a check mark on one day"
+    ],
+    [
+      "reportes-estadisticas",
+      "a rising bar chart with a trend arrow"
+    ],
+    [
+      "tablero-tickets",
+      "a kanban board with three columns of sticky cards"
+    ],
+    [
+      "documentos",
+      "a folder with documents sticking out"
+    ],
+    [
+      "citofonia-virtual",
+      "a rectangular wall-mounted intercom panel with a bright blue #3888E8 glossy body, white round speaker grill and one orange round call button (not a document, not paper, not beige)"
+    ],
+    [
+      "mi-comunidad",
+      "a small group of three houses with a heart above them"
+    ],
+    [
+      "integraciones",
+      "two rounded electric plug connectors, one blue and one orange, floating and clicking together with a small orange spark, nothing behind them (no paper, no document, no dumbbell)"
+    ],
+    [
+      "visitante",
+      "a visitor badge on a lanyard"
+    ],
+    [
+      "paquete-recibido",
+      "a parcel box with an orange check mark badge"
+    ],
+    [
+      "mudanza",
+      "a moving cardboard box with a couch, moving day"
+    ]
+  ],
+  "ilustraciones": [
+    [
+      "edificio-residencial",
+      "a modern residential apartment building with balconies, trees and a small entrance"
+    ],
+    [
+      "porteria",
+      "a small residential building entrance booth with a glass window and a friendly security guard in a blue uniform standing next to a striped orange and white boom barrier gate (no documents, no paper)"
+    ],
+    [
+      "persona-con-celular",
+      "a friendly resident person standing and holding a smartphone, smiling"
+    ],
+    [
+      "entrega-de-paquete",
+      "a delivery courier in a blue uniform handing a parcel box to a smiling resident, both standing on a small round floor platform, the whole scene fully inside the frame with empty white space around it, no walls touching the edges"
+    ],
+    [
+      "pago-desde-el-celular",
+      "a hand holding a blue smartphone with a plain blank coin with no symbols and a credit card floating next to it, paying online"
+    ],
+    [
+      "asistente-ia",
+      "a friendly round robot assistant waving next to floating chat bubbles"
+    ],
+    [
+      "reserva-de-areas",
+      "a community swimming pool with lounge chairs and a calendar floating above"
+    ],
+    [
+      "comunidad-conectada",
+      "several small residential buildings connected by glowing lines with chat bubbles and bells"
+    ]
+  ],
+  "fondos": [
+    [
+      "fondo-azul-ondas",
+      "Wide smooth flowing waves."
+    ],
+    [
+      "fondo-azul-esferas",
+      "Floating glossy spheres of different sizes at the edges."
+    ],
+    [
+      "fondo-azul-circulos",
+      "Large concentric soft circles, like a halo for a phone mockup."
+    ],
+    [
+      "fondo-azul-capas",
+      "Layered rounded rectangles like stacked cards, very soft depth."
+    ],
+    [
+      "fondo-azul-degradado",
+      "Soft radial gradient with bokeh light spots."
+    ],
+    [
+      "fondo-azul-intenso",
+      "Saturated bright blue #3888E8 and deep navy background filling the whole frame, soft glossy curved shapes at the corners, no white areas."
+    ]
+  ]
+}
