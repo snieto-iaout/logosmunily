@@ -1,0 +1,76 @@
+{
+ "id": "citofonia-guarda-logos",
+ "version_app": "2.55.1",
+ "superficie": "app_guardas",
+ "paquete": "com.munily.mobile.guard",
+ "llamada": true,
+ "video": "#34",
+ "articulo": null,
+ "nota": "Llama al residente demo (mario munily, t1-504) y cuelga en «Llamando…». Aprobado por Sergio el 10 y el 11-nov-2026, incluido el toque sin nombre de llamar.",
+ "pasos": [
+  {
+   "pantalla": "inicio"
+  },
+  {
+   "verificar_prefijo": "Hola,"
+  },
+  {
+   "captura": "1-inicio"
+  },
+  {
+   "tocar": {
+    "texto": "Citofonia"
+   },
+   "despues": 2.5
+  },
+  {
+   "pantalla": "citofonia"
+  },
+  {
+   "captura": "2-citofonia"
+  },
+  {
+   "escribir": "504",
+   "en": {
+    "texto": "Buscar unidad"
+   },
+   "despues": 2
+  },
+  {
+   "teclado": "cerrar",
+   "despues": 1.5
+  },
+  {
+   "tocar": {
+    "prefijo": "t1-504"
+   },
+   "despues": 3
+  },
+  {
+   "pantalla": "contactos"
+  },
+  {
+   "captura": "3-contactos"
+  },
+  {
+   "tocar_sin_nombre": {
+    "fila_de": {
+     "texto": "mario munily"
+    }
+   },
+   "riesgoso": true,
+   "aprobado": "Sergio, 15-dic-2026: 2 llamadas de citofonía de ejemplo para logosmunily",
+   "despues": 3
+  },
+  {
+   "pantalla": "llamando"
+  },
+  {
+   "captura": "4-llamando"
+  },
+  {
+   "colgar": true,
+   "despues": 2
+  }
+ ]
+}

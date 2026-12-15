@@ -19,7 +19,8 @@ const CHROMIUM = process.env.CHROMIUM_SIN_INTERFAZ
   ?? 'C:/Users/sergi/AppData/Local/ms-playwright/chromium_headless_shell-1243/chrome-headless-shell-win64/chrome-headless-shell.exe';
 const { chromium } = require(PLAYWRIGHT);
 
-const URL_BASE = process.env.DASHBOARD_UAT_URL ?? 'https://dashboard-uat.munily.xyz';
+const URL_BASE = process.env.DASHBOARD_UAT_URL;
+if (!URL_BASE) { console.error('Falta DASHBOARD_UAT_URL en el .env'); process.exit(1); }
 const reconocer = process.argv.includes('--reconocer');
 const carpeta = reconocer ? 'tmp/dashboard-reco' : process.argv[2];
 const idioma = process.argv[3] ?? 'es';
@@ -165,6 +166,12 @@ try {
         if (!usado) { console.log(`NO ENCONTRADO: ${m.archivo}`); continue; }
       }
       for (const paso of m.pasos ?? []) { await abrir(page, null, paso, true); await espera(800); }
+      // abrir_texto: abre un elemento de la lista (un chat, un aviso) para que la captura no salga vacía.
+      for (const t of m.abrir_texto ?? []) {
+        if (PROHIBIDO.test(t)) throw new Error(`bloqueado: ${t}`);
+        const el = page.getByText(t, { exact: false }).first();
+        if (await el.waitFor({ state: "visible", timeout: 10000 }).then(() => true, () => false)) { await el.click(); await espera(2000); } else console.log(`sin "${t}" en ${m.archivo}`);
+      }
       await esperarCarga(page);
       await limpiar(page);
       await privacidad(page);

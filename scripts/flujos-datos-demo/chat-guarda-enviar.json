@@ -1,0 +1,48 @@
+{
+ "id": "chat-guarda-enviar",
+ "version_app": "2.55.1",
+ "superficie": "app_guardas",
+ "paquete": "com.munily.mobile.guard",
+ "video": "#32",
+ "articulo": null,
+ "nota": "Envía UN mensaje al residente demo (mario munily, t1-504). Aprobado por Sergio el 10 y el 11-nov-2026, incluido el toque sin nombre de enviar.",
+ "pasos": [
+  {
+   "pantalla": "conversacion"
+  },
+  {
+   "escribir": "Buenas tardes, Mario. Su visita ya va subiendo al apartamento.",
+   "en": {
+    "texto": "Escribe un mensaje"
+   },
+   "despues": 2
+  },
+  {
+   "teclado": "cerrar",
+   "despues": 1.5
+  },
+  {
+   "pantalla": "mensaje-escrito"
+  },
+  {
+   "captura": "3-escrito"
+  },
+  {
+   "tocar_sin_nombre": {
+    "fila_de": {
+     "texto": "Buenas tardes, Mario. Su visita ya va subiendo al apartamento."
+    },
+    "x1_min": 850
+   },
+   "riesgoso": true,
+   "aprobado": "Sergio, 15-dic-2026: datos de ejemplo para logosmunily (chat entre residente, guarda y administración)",
+   "despues": 3
+  },
+  {
+   "pantalla": "enviado"
+  },
+  {
+   "captura": "4-enviado"
+  }
+ ]
+}

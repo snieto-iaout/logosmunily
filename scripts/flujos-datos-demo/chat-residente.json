@@ -1,0 +1,107 @@
+{
+ "id": "chat-residente-logos",
+ "version_app": "2.55.1",
+ "superficie": "app_residentes",
+ "paquete": "com.munily.movil",
+ "pasos": [
+  {
+   "pantalla": "inicio"
+  },
+  {
+   "verificar": "Hola, mario munily"
+  },
+  {
+   "tocar_sin_nombre": {
+    "fila_de": {
+     "desc": "t1-504"
+    },
+    "x1_min": 900
+   },
+   "riesgoso": true,
+   "aprobado": "abre Mensajes (ícono sin nombre junto al selector de unidad)",
+   "despues": 4
+  },
+  {
+   "pantalla": "mensajes"
+  },
+  {
+   "tocar": {
+    "prefijo": "Guardia Munily"
+   },
+   "despues": 4
+  },
+  {
+   "pantalla": "conv-Guardia Munily"
+  },
+  {
+   "escribir": "Perfecto, muchas gracias. Ya lo estoy esperando.",
+   "en": {
+    "texto": "Escribe un mensaje"
+   },
+   "despues": 2
+  },
+  {
+   "teclado": "cerrar",
+   "despues": 1.5
+  },
+  {
+   "tocar_sin_nombre": {
+    "fila_de": {
+     "texto": "Perfecto, muchas gracias. Ya lo estoy esperando."
+    },
+    "x1_min": 850
+   },
+   "riesgoso": true,
+   "aprobado": "Pedido de Sergio, 15-dic-2026: conversaciones de ejemplo entre residente, guarda y administración para logosmunily",
+   "despues": 3
+  },
+  {
+   "captura": "enviado-Guardia"
+  },
+  {
+   "atras": true,
+   "despues": 3
+  },
+  {
+   "tocar": {
+    "prefijo": "maria"
+   },
+   "despues": 4
+  },
+  {
+   "pantalla": "conv-maria"
+  },
+  {
+   "escribir": "Muchas gracias. Llegaremos puntuales.",
+   "en": {
+    "texto": "Escribe un mensaje"
+   },
+   "despues": 2
+  },
+  {
+   "teclado": "cerrar",
+   "despues": 1.5
+  },
+  {
+   "tocar_sin_nombre": {
+    "fila_de": {
+     "texto": "Muchas gracias. Llegaremos puntuales."
+    },
+    "x1_min": 850
+   },
+   "riesgoso": true,
+   "aprobado": "Pedido de Sergio, 15-dic-2026: conversaciones de ejemplo entre residente, guarda y administración para logosmunily",
+   "despues": 3
+  },
+  {
+   "captura": "enviado-maria"
+  },
+  {
+   "atras": true,
+   "despues": 3
+  },
+  {
+   "captura": "lista"
+  }
+ ]
+}

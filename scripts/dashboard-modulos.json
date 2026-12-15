@@ -34,6 +34,9 @@
         "Avisos",
         "Announcements",
         "Notices"
+      ],
+      "abrir_texto": [
+        "Novena de aguinaldos"
       ]
     },
     {
@@ -46,6 +49,9 @@
       "boton": [
         "Chats",
         "Chat"
+      ],
+      "abrir_texto": [
+        "t1-504"
       ]
     },
     {

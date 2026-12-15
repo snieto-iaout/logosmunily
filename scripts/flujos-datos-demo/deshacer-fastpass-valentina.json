@@ -1,0 +1,52 @@
+{
+ "id": "deshacer-fastpass-valentina",
+ "modo": "deshacer",
+ "version_app": "2.55.1",
+ "superficie": "app_residentes",
+ "nota": "Deshace el FastPass de ejemplo de Valentina Ríos (logosmunily, 15-dic).",
+ "pasos": [
+  {
+   "pantalla": "inicio"
+  },
+  {
+   "verificar": "Hola, mario munily"
+  },
+  {
+   "tocar": {
+    "desc": "Visitas"
+   },
+   "despues": 3
+  },
+  {
+   "pantalla": "visitas"
+  },
+  {
+   "captura": "d-1-visitas"
+  },
+  {
+   "tocar": {
+    "prefijo": "Valentina Ríos"
+   },
+   "despues": 3
+  },
+  {
+   "pantalla": "detalle-visita"
+  },
+  {
+   "captura": "d-2-detalle"
+  },
+  {
+   "deshacer_sin_nombre": {
+    "x1_min": 800,
+    "y2_max": 330
+   },
+   "despues": 2.5
+  },
+  {
+   "pantalla": "menu-visita"
+  },
+  {
+   "captura": "d-3-menu"
+  }
+ ]
+}

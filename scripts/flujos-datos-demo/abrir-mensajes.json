@@ -1,0 +1,1 @@
+{"id":"abrir-mensajes","modo":"lectura","version_app":"2.55.1","superficie":"app_residentes","paquete":"com.munily.movil","pasos":[{"pantalla":"inicio"},{"tocar_sin_nombre":{"fila_de":{"desc":"t1-504"},"x1_min":900},"riesgoso":true,"aprobado":"solo abre Mensajes (ícono sin nombre junto al selector de unidad)","despues":4},{"pantalla":"mensajes"}]}
