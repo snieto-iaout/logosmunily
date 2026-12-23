@@ -9,7 +9,7 @@ Logos, íconos 3D, capturas de la app y del dashboard, mockups e imágenes gener
 **URL raw base:** `https://raw.githubusercontent.com/snieto-iaout/logosmunily/main/` + la ruta del archivo (con los espacios como `%20`). Ejemplo:
 `https://raw.githubusercontent.com/snieto-iaout/logosmunily/main/munily-logo-positive.png`
 
-Última actualización: **2026-12-23** · 409 imágenes. Cada una está en el catálogo de abajo y en
+Última actualización: **2026-12-23** · 412 imágenes. Cada una está en el catálogo de abajo y en
 [`catalogo.json`](catalogo.json), con su descripción, tipo, plataforma, rol, idioma, versión, fecha y
 origen (y el modelo y el prompt en las de IA).
 
@@ -19,8 +19,8 @@ origen (y el modelo y el prompt en las de IA).
 - [Íconos 3D](#íconos-3d) (158)
 - [App de residentes](#app-de-residentes) (102)
 - [Munily Operativo](#munily-operativo) (25)
-- [Dashboard](#dashboard) (36)
-- [Mockups](#mockups) (44)
+- [Dashboard](#dashboard) (38)
+- [Mockups](#mockups) (45)
 - [Imágenes de IA](#imágenes-de-ia) (42)
 
 Más abajo: [carpetas](#carpetas) · [versiones](#versiones) · [capturas retiradas](#capturas-retiradas) ·
@@ -454,7 +454,7 @@ Capturas de la app que usan los guardas.
 Capturas de la plataforma web de los administradores. Las anteriores incluyen Munily Financiero y el software contable.
 
 <details>
-<summary><b>Capturas en español</b> (16)</summary>
+<summary><b>Capturas en español</b> (17)</summary>
 
 | Imagen | Archivo | Qué es | Plataforma, rol y pantalla | Origen |
 |:---:|---|---|---|---|
@@ -470,6 +470,7 @@ Capturas de la plataforma web de los administradores. Las anteriores incluyen Mu
 | <a href="capturas/2026-12_uat-2026-12-15/dashboard-admin/es/dashboard-llamadas_es.png"><img src="capturas/2026-12_uat-2026-12-15/dashboard-admin/es/dashboard-llamadas_es.png" width="80" alt=""></a> | [dashboard-llamadas\_es.png](capturas/2026-12_uat-2026-12-15/dashboard-admin/es/dashboard-llamadas_es.png) | Registro de las llamadas del guarda: totales arriba y dos llamadas sin respuesta en la tabla. Dashboard del 2026-12-15, español. | Web · administrador<br>Seguridad · Llamadas | Captura real |
 | <a href="capturas/2026-12_uat-2026-12-15/dashboard-admin/es/dashboard-mi-comunidad_es.png"><img src="capturas/2026-12_uat-2026-12-15/dashboard-admin/es/dashboard-mi-comunidad_es.png" width="80" alt=""></a> | [dashboard-mi-comunidad\_es.png](capturas/2026-12_uat-2026-12-15/dashboard-admin/es/dashboard-mi-comunidad_es.png) | Datos del PH de prueba: nombre, país y moneda. La dirección y el mapa están difuminados. Dashboard del 2026-12-15, español. | Web · administrador<br>Configuraciones · Mi comunidad | Captura real |
 | <a href="capturas/2026-12_uat-2026-12-15/dashboard-admin/es/dashboard-reservaciones_es.png"><img src="capturas/2026-12_uat-2026-12-15/dashboard-admin/es/dashboard-reservaciones_es.png" width="80" alt=""></a> | [dashboard-reservaciones\_es.png](capturas/2026-12_uat-2026-12-15/dashboard-admin/es/dashboard-reservaciones_es.png) | Lista de reservas con totales por estado y tres reservas de ejemplo aprobadas. Dashboard del 2026-12-15, español. | Web · administrador<br>Operativa · Reservaciones | Captura real |
+| <a href="capturas/2026-12_uat-2026-12-15/dashboard-admin/es/dashboard-tickets-solicitudes_es.png"><img src="capturas/2026-12_uat-2026-12-15/dashboard-admin/es/dashboard-tickets-solicitudes_es.png" width="80" alt=""></a> | [dashboard-tickets-solicitudes\_es.png](capturas/2026-12_uat-2026-12-15/dashboard-admin/es/dashboard-tickets-solicitudes_es.png) | Gestión de tickets (PQRS) filtrada por los últimos 7 días: cuatro solicitudes de ejemplo ya cerradas (copia de un acta, ruido, cobro doble y puntos de reciclaje) y los totales por estado. Dashboard del 2026-12-23, español. | Web · administrador<br>Operativa · Tickets | Captura real |
 | <a href="capturas/2026-12_uat-2026-12-15/dashboard-admin/es/dashboard-tickets_es.png"><img src="capturas/2026-12_uat-2026-12-15/dashboard-admin/es/dashboard-tickets_es.png" width="80" alt=""></a> | [dashboard-tickets\_es.png](capturas/2026-12_uat-2026-12-15/dashboard-admin/es/dashboard-tickets_es.png) | Gestión de tickets (PQRS): totales por estado, filtros y tabla con tickets de ejemplo. Dashboard del 2026-12-15, español. | Web · administrador<br>Operativa · Tickets | Captura real |
 | <a href="capturas/2026-12_uat-2026-12-15/dashboard-admin/es/dashboard-unidades_es.png"><img src="capturas/2026-12_uat-2026-12-15/dashboard-admin/es/dashboard-unidades_es.png" width="80" alt=""></a> | [dashboard-unidades\_es.png](capturas/2026-12_uat-2026-12-15/dashboard-admin/es/dashboard-unidades_es.png) | Tabla de unidades del PH de prueba, con filtros y el botón para añadir una. Dashboard del 2026-12-15, español. | Web · administrador<br>Configuraciones · Unidades | Captura real |
 | <a href="capturas/2026-12_uat-2026-12-15/dashboard-admin/es/dashboard-usuarios_es.png"><img src="capturas/2026-12_uat-2026-12-15/dashboard-admin/es/dashboard-usuarios_es.png" width="80" alt=""></a> | [dashboard-usuarios\_es.png](capturas/2026-12_uat-2026-12-15/dashboard-admin/es/dashboard-usuarios_es.png) | Tabla de usuarios de ejemplo con unidad, rol y un interruptor para activarlos. Los correos están difuminados. Dashboard del 2026-12-15, español. | Web · administrador<br>Configuraciones · Usuarios | Captura real |
@@ -478,7 +479,7 @@ Capturas de la plataforma web de los administradores. Las anteriores incluyen Mu
 </details>
 
 <details>
-<summary><b>Capturas en inglés</b> (16)</summary>
+<summary><b>Capturas en inglés</b> (17)</summary>
 
 | Imagen | Archivo | Qué es | Plataforma, rol y pantalla | Origen |
 |:---:|---|---|---|---|
@@ -494,6 +495,7 @@ Capturas de la plataforma web de los administradores. Las anteriores incluyen Mu
 | <a href="capturas/2026-12_uat-2026-12-15/dashboard-admin/en/dashboard-llamadas_en.png"><img src="capturas/2026-12_uat-2026-12-15/dashboard-admin/en/dashboard-llamadas_en.png" width="80" alt=""></a> | [dashboard-llamadas\_en.png](capturas/2026-12_uat-2026-12-15/dashboard-admin/en/dashboard-llamadas_en.png) | Registro de las llamadas del guarda: totales arriba y dos llamadas sin respuesta en la tabla. Dashboard del 2026-12-15, inglés. | Web · administrador<br>Security · Calls | Captura real |
 | <a href="capturas/2026-12_uat-2026-12-15/dashboard-admin/en/dashboard-mi-comunidad_en.png"><img src="capturas/2026-12_uat-2026-12-15/dashboard-admin/en/dashboard-mi-comunidad_en.png" width="80" alt=""></a> | [dashboard-mi-comunidad\_en.png](capturas/2026-12_uat-2026-12-15/dashboard-admin/en/dashboard-mi-comunidad_en.png) | Datos del PH de prueba: nombre, país y moneda. La dirección y el mapa están difuminados. Dashboard del 2026-12-15, inglés. | Web · administrador<br>Settings · My community | Captura real |
 | <a href="capturas/2026-12_uat-2026-12-15/dashboard-admin/en/dashboard-reservaciones_en.png"><img src="capturas/2026-12_uat-2026-12-15/dashboard-admin/en/dashboard-reservaciones_en.png" width="80" alt=""></a> | [dashboard-reservaciones\_en.png](capturas/2026-12_uat-2026-12-15/dashboard-admin/en/dashboard-reservaciones_en.png) | Lista de reservas con totales por estado y tres reservas de ejemplo aprobadas. Dashboard del 2026-12-15, inglés. | Web · administrador<br>Operational · Reservations | Captura real |
+| <a href="capturas/2026-12_uat-2026-12-15/dashboard-admin/en/dashboard-tickets-solicitudes_en.png"><img src="capturas/2026-12_uat-2026-12-15/dashboard-admin/en/dashboard-tickets-solicitudes_en.png" width="80" alt=""></a> | [dashboard-tickets-solicitudes\_en.png](capturas/2026-12_uat-2026-12-15/dashboard-admin/en/dashboard-tickets-solicitudes_en.png) | Gestión de tickets (PQRS) filtrada por los últimos 7 días: cuatro solicitudes de ejemplo ya cerradas (copia de un acta, ruido, cobro doble y puntos de reciclaje) y los totales por estado. Dashboard del 2026-12-23, inglés. | Web · administrador<br>Operational · Tickets | Captura real |
 | <a href="capturas/2026-12_uat-2026-12-15/dashboard-admin/en/dashboard-tickets_en.png"><img src="capturas/2026-12_uat-2026-12-15/dashboard-admin/en/dashboard-tickets_en.png" width="80" alt=""></a> | [dashboard-tickets\_en.png](capturas/2026-12_uat-2026-12-15/dashboard-admin/en/dashboard-tickets_en.png) | Gestión de tickets (PQRS): totales por estado, filtros y tabla con tickets de ejemplo. Dashboard del 2026-12-15, inglés. | Web · administrador<br>Operational · Tickets | Captura real |
 | <a href="capturas/2026-12_uat-2026-12-15/dashboard-admin/en/dashboard-unidades_en.png"><img src="capturas/2026-12_uat-2026-12-15/dashboard-admin/en/dashboard-unidades_en.png" width="80" alt=""></a> | [dashboard-unidades\_en.png](capturas/2026-12_uat-2026-12-15/dashboard-admin/en/dashboard-unidades_en.png) | Tabla de unidades del PH de prueba, con filtros y el botón para añadir una. Dashboard del 2026-12-15, inglés. | Web · administrador<br>Settings · Units | Captura real |
 | <a href="capturas/2026-12_uat-2026-12-15/dashboard-admin/en/dashboard-usuarios_en.png"><img src="capturas/2026-12_uat-2026-12-15/dashboard-admin/en/dashboard-usuarios_en.png" width="80" alt=""></a> | [dashboard-usuarios\_en.png](capturas/2026-12_uat-2026-12-15/dashboard-admin/en/dashboard-usuarios_en.png) | Tabla de usuarios de ejemplo con unidad, rol y un interruptor para activarlos. Los correos están difuminados. Dashboard del 2026-12-15, inglés. | Web · administrador<br>Settings · Users | Captura real |
@@ -537,7 +539,7 @@ Celulares y portátiles armados en código con las capturas de arriba. Fondo tra
 </details>
 
 <details>
-<summary><b>Portátil y celular</b> (10)</summary>
+<summary><b>Portátil y celular</b> (11)</summary>
 
 | Imagen | Archivo | Qué es | Plataforma, rol y pantalla | Origen |
 |:---:|---|---|---|---|
@@ -549,7 +551,8 @@ Celulares y portátiles armados en código con las capturas de arriba. Fondo tra
 | <a href="mockups/2026-12/administrador-inicio-laptop-celular_en.png"><img src="mockups/2026-12/administrador-inicio-laptop-celular_en.webp" width="80" alt=""></a> | [administrador-inicio-laptop-celular\_en.png](mockups/2026-12/administrador-inicio-laptop-celular_en.png) | Mockup: portátil con el inicio del dashboard y celular con el inicio de la app de residentes. Sirve para mostrar la plataforma completa. Dashboard del 2026-12-15 y app 2.55.1, inglés. | Web y Android · administrador<br>Home + Home | Mockup armado con capturas |
 | <a href="mockups/2026-12/administrador-inicio-laptop-celular_es.png"><img src="mockups/2026-12/administrador-inicio-laptop-celular_es.webp" width="80" alt=""></a> | [administrador-inicio-laptop-celular\_es.png](mockups/2026-12/administrador-inicio-laptop-celular_es.png) | Mockup: portátil con el inicio del dashboard y celular con el inicio de la app de residentes. Sirve para mostrar la plataforma completa. Dashboard del 2026-12-15 y app 2.55.1, español. | Web y Android · administrador<br>Inicio + Inicio | Mockup armado con capturas |
 | <a href="mockups/2026-12/administrador-reservaciones-laptop-celular_es.png"><img src="mockups/2026-12/administrador-reservaciones-laptop-celular_es.webp" width="80" alt=""></a> | [administrador-reservaciones-laptop-celular\_es.png](mockups/2026-12/administrador-reservaciones-laptop-celular_es.png) | Mockup: portátil con las reservaciones del dashboard y celular con «Mis reservas» de la app de residentes. Dashboard del 2026-12-15 y app 2.55.1, español. | Web y Android · administrador<br>Operativa · Reservaciones + Reserva de áreas · Mis reservas | Mockup armado con capturas |
-| <a href="mockups/2026-12/administrador-tickets-laptop-celular_es.png"><img src="mockups/2026-12/administrador-tickets-laptop-celular_es.webp" width="80" alt=""></a> | [administrador-tickets-laptop-celular\_es.png](mockups/2026-12/administrador-tickets-laptop-celular_es.png) | Mockup: portátil con la gestión de tickets del dashboard y celular con la lista de PQRS de la app de residentes. Dashboard del 2026-12-15 y app 2.55.1, español. | Web y Android · administrador<br>Operativa · Tickets + PQRS | Mockup armado con capturas |
+| <a href="mockups/2026-12/administrador-tickets-laptop-celular_en.png"><img src="mockups/2026-12/administrador-tickets-laptop-celular_en.webp" width="80" alt=""></a> | [administrador-tickets-laptop-celular\_en.png](mockups/2026-12/administrador-tickets-laptop-celular_en.png) | Mockup: portátil con la gestión de tickets del dashboard y celular con la lista de PQRS de la app de residentes, con las mismas cuatro solicitudes. En el celular tienen estados distintos (resuelto, en curso y pendiente); en el portátil ya están cerradas. Dashboard del 2026-12-23 y app 2.55.1, inglés. | Web y Android · administrador<br>Operational · Tickets + Requests | Mockup armado con capturas |
+| <a href="mockups/2026-12/administrador-tickets-laptop-celular_es.png"><img src="mockups/2026-12/administrador-tickets-laptop-celular_es.webp" width="80" alt=""></a> | [administrador-tickets-laptop-celular\_es.png](mockups/2026-12/administrador-tickets-laptop-celular_es.png) | Mockup: portátil con la gestión de tickets del dashboard y celular con la lista de PQRS de la app de residentes, con las mismas cuatro solicitudes. En el celular tienen estados distintos (resuelto, en curso y pendiente); en el portátil ya están cerradas. Dashboard del 2026-12-23 y app 2.55.1, español. | Web y Android · administrador<br>Operativa · Tickets + PQRS | Mockup armado con capturas |
 | <a href="mockups/2026-12/administrador-visitas-laptop-celular_es.png"><img src="mockups/2026-12/administrador-visitas-laptop-celular_es.webp" width="80" alt=""></a> | [administrador-visitas-laptop-celular\_es.png](mockups/2026-12/administrador-visitas-laptop-celular_es.png) | Mockup: portátil con las visitas del dashboard y celular con el historial de visitas del guarda (Munily Operativo). Dashboard del 2026-12-15 y app 2.55.1, español. | Web y Android · administrador<br>Seguridad · Visitas + Visitas · Historial | Mockup armado con capturas |
 
 </details>

@@ -202,8 +202,16 @@
    "rol": "administrador",
    "modulo": "tickets",
    "idioma": "es",
-   "pantalla": "dashboard-tickets_es.png",
+   "pantalla": "dashboard-tickets-solicitudes_es.png",
    "captura": "app-residentes/es/residente-pqrs_es.png"
+  },
+  {
+   "formato": "laptop-celular",
+   "rol": "administrador",
+   "modulo": "tickets",
+   "idioma": "en",
+   "pantalla": "dashboard-tickets-solicitudes_en.png",
+   "captura": "app-residentes/en/residente-pqrs_en.png"
   },
   {
    "formato": "laptop-celular",

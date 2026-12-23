@@ -3,6 +3,9 @@
   "version_app": "2.55.1",
   "version_operativo": "2.55.1",
   "version_dashboard": "UAT, 15-dic-2026 (el dashboard no muestra número de versión)",
+  "versiones_dashboard": {
+    "dashboard-tickets-solicitudes": "UAT, 23-dic-2026 (el dashboard no muestra número de versión)"
+  },
   "grupos": [
     {
       "destino": "capturas/2026-12_v2.55.1/app-residentes",
@@ -198,6 +201,7 @@
       "archivos": [
         "dashboard-inicio",
         "dashboard-tickets",
+        "dashboard-tickets-solicitudes",
         "dashboard-avisos",
         "dashboard-chats",
         "dashboard-reservaciones",

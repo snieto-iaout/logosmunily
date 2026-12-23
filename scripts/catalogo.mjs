@@ -13,6 +13,8 @@ const RAIZ = path.resolve(path.dirname(new URL(import.meta.url).pathname.replace
 const RAW = 'https://raw.githubusercontent.com/snieto-iaout/logosmunily/main/';
 const leer = (r, def) => fs.existsSync(path.join(RAIZ, r)) ? JSON.parse(fs.readFileSync(path.join(RAIZ, r), 'utf8')) : def;
 const caps = leer('scripts/capturas.json');
+// Versión del dashboard de una captura: las que se tomaron otro día están en versiones_dashboard.
+const versionDash = (ruta) => caps.versiones_dashboard?.[path.basename(ruta).replace(/_(es|en)\.png$/, '')] ?? caps.version_dashboard;
 const anterior = leer('catalogo.json', { archivos: [] }).archivos;
 const nfc = (r) => r.normalize('NFC'); // algunos nombres traen la tilde descompuesta
 const deAntes = (ruta) => anterior.find((a) => nfc(a.ruta) === nfc(ruta));
@@ -36,7 +38,7 @@ for (const ruta of recorrer('capturas').filter((r) => r.endsWith('.png'))) {
   archivos.push({
     ruta, tipo: 'captura', plataforma: dash ? 'web' : 'android',
     app: app, rol, modulo: base.replace(/^(residente|operativo|dashboard)-/, ''), idioma,
-    version: dash ? caps.version_dashboard : (rol === 'operativo' ? caps.version_operativo : caps.version_app),
+    version: dash ? versionDash(ruta) : (rol === 'operativo' ? caps.version_operativo : caps.version_app),
     fecha: fecha(ruta), origen: 'captura', entorno: 'UAT, cuentas demo y PH de prueba',
   });
 }
@@ -49,7 +51,7 @@ for (const ruta of recorrer('mockups').filter((r) => r.endsWith('.png'))) {
   archivos.push(m ? {
     ruta, webp: m.webp, tipo: 'mockup', formato: m.formato, plataforma: m.formato === 'laptop-celular' ? 'web + android' : 'android',
     rol: m.rol, modulo: m.modulo, idioma: m.idioma,
-    version: m.formato === 'laptop-celular' ? `dashboard ${caps.version_dashboard}; app ${caps.version_app}` : (m.rol === 'operativo' ? caps.version_operativo : caps.version_app),
+    version: m.formato === 'laptop-celular' ? `dashboard ${versionDash(m.capturas.find((c) => c.includes('dashboard-admin')))}; app ${caps.version_app}` : (m.rol === 'operativo' ? caps.version_operativo : caps.version_app),
     fecha: fecha(ruta), origen: 'mockup', capturas: m.capturas, tamano: `${m.ancho}x${m.alto}`,
   } : previo);
 }

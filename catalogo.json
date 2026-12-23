@@ -7,7 +7,7 @@
     "munily_operativo": "2.55.1",
     "dashboard": "UAT, 15-dic-2026 (el dashboard no muestra número de versión)"
   },
-  "total": 409,
+  "total": 412,
   "archivos": [
     {
       "ruta": "capturas/2026-12_uat-2026-12-15/dashboard-admin/en/dashboard-acceso-frecuente_en.png",
@@ -188,6 +188,21 @@
       "entorno": "UAT, cuentas demo y PH de prueba",
       "pantalla": "Operational · Reservations",
       "descripcion": "Lista de reservas con totales por estado y tres reservas de ejemplo aprobadas."
+    },
+    {
+      "ruta": "capturas/2026-12_uat-2026-12-15/dashboard-admin/en/dashboard-tickets-solicitudes_en.png",
+      "tipo": "captura",
+      "plataforma": "web",
+      "app": "dashboard-admin",
+      "rol": "administrador",
+      "modulo": "tickets-solicitudes",
+      "idioma": "en",
+      "version": "UAT, 23-dic-2026 (el dashboard no muestra número de versión)",
+      "fecha": "2026-12-23",
+      "origen": "captura",
+      "entorno": "UAT, cuentas demo y PH de prueba",
+      "pantalla": "Operational · Tickets",
+      "descripcion": "Gestión de tickets (PQRS) filtrada por los últimos 7 días: cuatro solicitudes de ejemplo ya cerradas (copia de un acta, ruido, cobro doble y puntos de reciclaje) y los totales por estado."
     },
     {
       "ruta": "capturas/2026-12_uat-2026-12-15/dashboard-admin/en/dashboard-tickets_en.png",
@@ -428,6 +443,21 @@
       "entorno": "UAT, cuentas demo y PH de prueba",
       "pantalla": "Operativa · Reservaciones",
       "descripcion": "Lista de reservas con totales por estado y tres reservas de ejemplo aprobadas."
+    },
+    {
+      "ruta": "capturas/2026-12_uat-2026-12-15/dashboard-admin/es/dashboard-tickets-solicitudes_es.png",
+      "tipo": "captura",
+      "plataforma": "web",
+      "app": "dashboard-admin",
+      "rol": "administrador",
+      "modulo": "tickets-solicitudes",
+      "idioma": "es",
+      "version": "UAT, 23-dic-2026 (el dashboard no muestra número de versión)",
+      "fecha": "2026-12-23",
+      "origen": "captura",
+      "entorno": "UAT, cuentas demo y PH de prueba",
+      "pantalla": "Operativa · Tickets",
+      "descripcion": "Gestión de tickets (PQRS) filtrada por los últimos 7 días: cuatro solicitudes de ejemplo ya cerradas (copia de un acta, ruido, cobro doble y puntos de reciclaje) y los totales por estado."
     },
     {
       "ruta": "capturas/2026-12_uat-2026-12-15/dashboard-admin/es/dashboard-tickets_es.png",
@@ -2330,6 +2360,26 @@
       "descripcion": "Mockup: portátil con las reservaciones del dashboard y celular con «Mis reservas» de la app de residentes."
     },
     {
+      "ruta": "mockups/2026-12/administrador-tickets-laptop-celular_en.png",
+      "webp": "mockups/2026-12/administrador-tickets-laptop-celular_en.webp",
+      "tipo": "mockup",
+      "formato": "laptop-celular",
+      "plataforma": "web + android",
+      "rol": "administrador",
+      "modulo": "tickets",
+      "idioma": "en",
+      "version": "dashboard UAT, 23-dic-2026 (el dashboard no muestra número de versión); app 2.55.1",
+      "fecha": "2026-12-23",
+      "origen": "mockup",
+      "capturas": [
+        "capturas/2026-12_uat-2026-12-15/dashboard-admin/en/dashboard-tickets-solicitudes_en.png",
+        "capturas/2026-12_v2.55.1/app-residentes/en/residente-pqrs_en.png"
+      ],
+      "tamano": "2400x1500",
+      "pantalla": "Operational · Tickets + Requests",
+      "descripcion": "Mockup: portátil con la gestión de tickets del dashboard y celular con la lista de PQRS de la app de residentes, con las mismas cuatro solicitudes. En el celular tienen estados distintos (resuelto, en curso y pendiente); en el portátil ya están cerradas."
+    },
+    {
       "ruta": "mockups/2026-12/administrador-tickets-laptop-celular_es.png",
       "webp": "mockups/2026-12/administrador-tickets-laptop-celular_es.webp",
       "tipo": "mockup",
@@ -2338,16 +2388,16 @@
       "rol": "administrador",
       "modulo": "tickets",
       "idioma": "es",
-      "version": "dashboard UAT, 15-dic-2026 (el dashboard no muestra número de versión); app 2.55.1",
-      "fecha": "2026-12-15",
+      "version": "dashboard UAT, 23-dic-2026 (el dashboard no muestra número de versión); app 2.55.1",
+      "fecha": "2026-12-23",
       "origen": "mockup",
       "capturas": [
-        "capturas/2026-12_uat-2026-12-15/dashboard-admin/es/dashboard-tickets_es.png",
+        "capturas/2026-12_uat-2026-12-15/dashboard-admin/es/dashboard-tickets-solicitudes_es.png",
         "capturas/2026-12_v2.55.1/app-residentes/es/residente-pqrs_es.png"
       ],
       "tamano": "2400x1500",
       "pantalla": "Operativa · Tickets + PQRS",
-      "descripcion": "Mockup: portátil con la gestión de tickets del dashboard y celular con la lista de PQRS de la app de residentes."
+      "descripcion": "Mockup: portátil con la gestión de tickets del dashboard y celular con la lista de PQRS de la app de residentes, con las mismas cuatro solicitudes. En el celular tienen estados distintos (resuelto, en curso y pendiente); en el portátil ya están cerradas."
     },
     {
       "ruta": "mockups/2026-12/administrador-visitas-laptop-celular_es.png",

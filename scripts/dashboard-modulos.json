@@ -24,6 +24,38 @@
       ]
     },
     {
+      "archivo": "dashboard-tickets-solicitudes",
+      "solo": "es",
+      "seccion": [
+        "Operativa",
+        "Operations",
+        "Operational"
+      ],
+      "boton": [
+        "Tickets"
+      ],
+      "abrir_texto": [
+        "Cualquier fecha",
+        "Últimos 7 días"
+      ]
+    },
+    {
+      "archivo": "dashboard-tickets-solicitudes",
+      "solo": "en",
+      "seccion": [
+        "Operativa",
+        "Operations",
+        "Operational"
+      ],
+      "boton": [
+        "Tickets"
+      ],
+      "abrir_texto": [
+        "Any date",
+        "Last 7 days"
+      ]
+    },
+    {
       "archivo": "dashboard-avisos",
       "seccion": [
         "Operativa",
