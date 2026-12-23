@@ -30,6 +30,11 @@ estándar (1080 × 2340 a 420) y las herramientas del proyecto de videos del Cen
 6. **Residente otra vez:** `chat-residente.json` responde al guarda y a la administración.
 7. **Primer ingreso:** aprobar un pre-registro en el dashboard; llega un correo con una clave
    temporal. Guárdala solo en el `.env` (`NUEVO_EMAIL` / `NUEVO_PASSWORD`) y entra con ella.
+8. **PQRS** (residente, pestaña «PQRS» → «Crear PQRS»): una petición, una queja, un reclamo y una
+   sugerencia. En el dashboard, «Tickets»: la petición, resuelta; la queja, en proceso; el reclamo,
+   con un comentario y en espera; la sugerencia, sin tocar. La app muestra «En proceso» y «En
+   espera» igual: «EN CURSO». Captura el mismo día: con el tiempo pasan a «EXPIRADO».
+   Para el inglés, cambia el idioma dentro de la app (Menú → Configuraciones → Idioma).
 
 ## Deshacer (al terminar las capturas)
 
@@ -39,6 +44,8 @@ estándar (1080 × 2340 a 420) y las herramientas del proyecto de videos del Cen
 - FastPass que sigan pendientes: `deshacer-fastpass-valentina.json` (cambiando el nombre) llega
   hasta «¿Seguro que quieres cancelar esta visita?»; se confirma mirando la pantalla.
 - Visitas que sigan adentro: «Marcar salida» desde el guarda.
-- **No se pueden borrar:** los mensajes de chat, las llamadas de citofonía y las visitas que ya
-  pasaron al historial.
+- PQRS: en el dashboard, «Marcar resuelto» y «Cerrar» en cada una (antes, «Reanudar» si está en
+  espera, o «Asignar» e «Iniciar trabajo» si es nueva). Quedan en la lista como cerradas.
+- **No se pueden borrar:** los mensajes de chat, las llamadas de citofonía, las PQRS (solo se
+  cierran) y las visitas que ya pasaron al historial.
 - Borra la instancia de Limrun y los dos assets; `lim android list` y `lim asset list` vacíos.

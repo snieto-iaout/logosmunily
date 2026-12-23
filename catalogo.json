@@ -7,7 +7,7 @@
     "munily_operativo": "2.55.1",
     "dashboard": "UAT, 15-dic-2026 (el dashboard no muestra número de versión)"
   },
-  "total": 406,
+  "total": 409,
   "archivos": [
     {
       "ruta": "capturas/2026-12_uat-2026-12-15/dashboard-admin/en/dashboard-acceso-frecuente_en.png",
@@ -865,6 +865,21 @@
       "descripcion": "Formulario vacío para crear una solicitud: título, categoría, descripción y archivo."
     },
     {
+      "ruta": "capturas/2026-12_v2.55.1/app-residentes/en/residente-pqrs-detalle_en.png",
+      "tipo": "captura",
+      "plataforma": "android",
+      "app": "app-residentes",
+      "rol": "residente",
+      "modulo": "pqrs-detalle",
+      "idioma": "en",
+      "version": "2.55.1",
+      "fecha": "2026-12-23",
+      "origen": "captura",
+      "entorno": "UAT, cuentas demo y PH de prueba",
+      "pantalla": "Request details",
+      "descripcion": "Detalle de un reclamo de ejemplo por el cobro doble de una reserva: estado «en curso», fecha, descripción y respuesta de la administración. Los textos de la solicitud están en español."
+    },
+    {
       "ruta": "capturas/2026-12_v2.55.1/app-residentes/en/residente-pqrs_en.png",
       "tipo": "captura",
       "plataforma": "android",
@@ -873,11 +888,11 @@
       "modulo": "pqrs",
       "idioma": "en",
       "version": "2.55.1",
-      "fecha": "2026-12-15",
+      "fecha": "2026-12-23",
       "origen": "captura",
       "entorno": "UAT, cuentas demo y PH de prueba",
       "pantalla": "Requests",
-      "descripcion": "Lista de solicitudes (PQRS) de ejemplo: cambio de luces, mudanza y fuga de agua, todas vencidas."
+      "descripcion": "Lista de solicitudes (PQRS) de ejemplo: una petición resuelta, una queja y un reclamo en curso y una sugerencia pendiente. Los textos de las solicitudes están en español."
     },
     {
       "ruta": "capturas/2026-12_v2.55.1/app-residentes/en/residente-primer-ingreso-avatar-elegido_en.png",
@@ -1615,6 +1630,21 @@
       "descripcion": "Formulario vacío para crear una solicitud: título, categoría, descripción y archivo."
     },
     {
+      "ruta": "capturas/2026-12_v2.55.1/app-residentes/es/residente-pqrs-detalle_es.png",
+      "tipo": "captura",
+      "plataforma": "android",
+      "app": "app-residentes",
+      "rol": "residente",
+      "modulo": "pqrs-detalle",
+      "idioma": "es",
+      "version": "2.55.1",
+      "fecha": "2026-12-23",
+      "origen": "captura",
+      "entorno": "UAT, cuentas demo y PH de prueba",
+      "pantalla": "Detalle de PQRS",
+      "descripcion": "Detalle de un reclamo de ejemplo por el cobro doble de una reserva: estado «en curso», fecha, descripción y respuesta de la administración. Los textos de la solicitud están en español."
+    },
+    {
       "ruta": "capturas/2026-12_v2.55.1/app-residentes/es/residente-pqrs_es.png",
       "tipo": "captura",
       "plataforma": "android",
@@ -1623,11 +1653,11 @@
       "modulo": "pqrs",
       "idioma": "es",
       "version": "2.55.1",
-      "fecha": "2026-12-15",
+      "fecha": "2026-12-23",
       "origen": "captura",
       "entorno": "UAT, cuentas demo y PH de prueba",
       "pantalla": "PQRS",
-      "descripcion": "Lista de solicitudes (PQRS) de ejemplo: cambio de luces, mudanza y fuga de agua, todas vencidas."
+      "descripcion": "Lista de solicitudes (PQRS) de ejemplo: una petición resuelta, una queja y un reclamo en curso y una sugerencia pendiente. Los textos de las solicitudes están en español."
     },
     {
       "ruta": "capturas/2026-12_v2.55.1/app-residentes/es/residente-primer-ingreso-datos-personales_es.png",
@@ -2796,6 +2826,25 @@
       "descripcion": "Mockup: celular de frente con el mensaje final del pre-registro, «¡Gracias por registrarte!»."
     },
     {
+      "ruta": "mockups/2026-12/residente-pqrs-circulo_en.png",
+      "webp": "mockups/2026-12/residente-pqrs-circulo_en.webp",
+      "tipo": "mockup",
+      "formato": "circulo",
+      "plataforma": "android",
+      "rol": "residente",
+      "modulo": "pqrs",
+      "idioma": "en",
+      "version": "2.55.1",
+      "fecha": "2026-12-23",
+      "origen": "mockup",
+      "capturas": [
+        "capturas/2026-12_v2.55.1/app-residentes/en/residente-pqrs_en.png"
+      ],
+      "tamano": "1600x1600",
+      "pantalla": "Requests",
+      "descripcion": "Mockup: celular con la lista de PQRS sobre un círculo azul (una petición resuelta, una queja y un reclamo en curso y una sugerencia pendiente) y una tarjeta flotante con la petición resuelta."
+    },
+    {
       "ruta": "mockups/2026-12/residente-pqrs-circulo_es.png",
       "webp": "mockups/2026-12/residente-pqrs-circulo_es.webp",
       "tipo": "mockup",
@@ -2805,14 +2854,14 @@
       "modulo": "pqrs",
       "idioma": "es",
       "version": "2.55.1",
-      "fecha": "2026-12-15",
+      "fecha": "2026-12-23",
       "origen": "mockup",
       "capturas": [
         "capturas/2026-12_v2.55.1/app-residentes/es/residente-pqrs_es.png"
       ],
       "tamano": "1600x1600",
       "pantalla": "PQRS",
-      "descripcion": "Mockup: celular con la lista de PQRS sobre un círculo azul, con una tarjeta flotante de una solicitud."
+      "descripcion": "Mockup: celular con la lista de PQRS sobre un círculo azul (una petición resuelta, una queja y un reclamo en curso y una sugerencia pendiente) y una tarjeta flotante con la petición resuelta."
     },
     {
       "ruta": "mockups/2026-12/residente-pqrs-solo_en.png",
@@ -2831,7 +2880,7 @@
       ],
       "tamano": "1080x1920",
       "pantalla": "Requests",
-      "descripcion": "Mockup: celular grande de frente, sin sombra, con la lista de PQRS: cambio de luces, mudanza y fuga de agua, todas vencidas. Mide lo mismo que el antiguo «MOCKUP PQRS.png»."
+      "descripcion": "Mockup: celular grande de frente, sin sombra, con la lista de PQRS: una petición resuelta, una queja y un reclamo en curso y una sugerencia pendiente. Mide lo mismo que el antiguo «MOCKUP PQRS.png»."
     },
     {
       "ruta": "mockups/2026-12/residente-pqrs-solo_es.png",
@@ -2850,7 +2899,7 @@
       ],
       "tamano": "1080x1920",
       "pantalla": "PQRS",
-      "descripcion": "Mockup: celular grande de frente, sin sombra, con la lista de PQRS: cambio de luces, mudanza y fuga de agua, todas vencidas. Mide lo mismo que el antiguo «MOCKUP PQRS.png»."
+      "descripcion": "Mockup: celular grande de frente, sin sombra, con la lista de PQRS: una petición resuelta, una queja y un reclamo en curso y una sugerencia pendiente. Mide lo mismo que el antiguo «MOCKUP PQRS.png»."
     },
     {
       "ruta": "mockups/2026-12/residente-reservas-areas-circulo_es.png",

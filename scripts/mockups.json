@@ -31,7 +31,17 @@
    "idioma": "es",
    "captura": "app-residentes/es/residente-pqrs_es.png",
    "tarjetas": [
-    [45, 582, 1035, 889]
+    [45, 532, 1035, 887]
+   ]
+  },
+  {
+   "formato": "circulo",
+   "rol": "residente",
+   "modulo": "pqrs",
+   "idioma": "en",
+   "captura": "app-residentes/en/residente-pqrs_en.png",
+   "tarjetas": [
+    [45, 530, 1035, 885]
    ]
   },
   {
