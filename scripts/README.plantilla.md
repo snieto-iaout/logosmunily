@@ -3,23 +3,37 @@
 Logos, íconos 3D, capturas de la app y del dashboard, mockups e imágenes generadas para Munily.
 
 > **Los archivos de este repo se enlazan por su URL raw** desde correos de n8n, munily.com y otras
-> piezas. **No se borra, renombra ni sobrescribe nada existente:** lo nuevo va siempre en carpetas
-> nuevas, con la fecha en el nombre.
+> piezas. **No se renombra ni se sobrescribe nada:** lo nuevo va siempre en carpetas nuevas, con la
+> fecha en el nombre. Solo se borra una imagen cuando ya tiene reemplazo y se cambiaron sus enlaces.
 
 **URL raw base:** `{{RAW}}` + la ruta del archivo (con los espacios como `%20`). Ejemplo:
 `{{RAW}}munily-logo-positive.png`
 
-Última actualización: **{{FECHA}}** · {{N_CAPTURAS}} capturas · {{N_MOCKUPS}} mockups · {{N_IA}} imágenes IA
-(cada una en PNG y WebP). Todo está listado en [`catalogo.json`](catalogo.json), con su tipo,
-plataforma, rol, módulo, idioma, versión, fecha y origen (y modelo y prompt en las de IA).
+Última actualización: **{{FECHA}}** · {{N_TOTAL}} imágenes. Cada una está en el catálogo de abajo y en
+[`catalogo.json`](catalogo.json), con su descripción, tipo, plataforma, rol, idioma, versión, fecha y
+origen (y el modelo y el prompt en las de IA).
+
+## Índice del catálogo
+
+{{INDICE}}
+
+Más abajo: [carpetas](#carpetas) · [versiones](#versiones) · [capturas retiradas](#capturas-retiradas) ·
+[cómo regenerar](#cómo-regenerar) · [pendiente](#pendiente)
+
+## Catálogo
+
+La miniatura y el nombre abren el archivo. Para usar una imagen en un correo o una página, arma su URL
+con la base de arriba. Las secciones largas se abren con un clic.
+
+{{CATALOGO}}
 
 ## Carpetas
 
 | Carpeta | Qué tiene |
 |---|---|
 | `munily-logo-positive.png`, `munily-logo-negative.png` | Logo oficial (positivo para fondo claro, negativo para fondo azul). Es el único logo válido: la IA nunca lo genera. |
-| `ICONOS 3D Munily/` | Íconos 3D originales de la marca. Ojo: `Pool.png` es una bola de billar y `Admin.png` es de pagos; los nombres no describen el dibujo. |
-| `screanshots munily/` | Capturas y mockups anteriores (versiones viejas de la app). Se conservan tal cual. |
+| `ICONOS 3D Munily/` | Íconos 3D originales de la marca. Ojo: algunos nombres no describen el dibujo (`Pool.png` es una bola de billar y `Admin.png` es de pagos). |
+| `screanshots munily/` | Las {{N_ANTERIORES}} imágenes de junio de 2026 que no tienen reemplazo (ver «Capturas retiradas»). |
 | `capturas/AAAA-MM_v<versión>/app-residentes/{es,en}/` | Capturas de la app de residentes (Android, 1080 × 2340, barra de estado limpia a las 9:41). |
 | `capturas/AAAA-MM_v<versión>/munily-operativo/{es,en}/` | Capturas de Munily Operativo, la app de guardas. |
 | `capturas/AAAA-MM_<versión o fecha>/dashboard-admin/{es,en}/` | Capturas del dashboard web de administradores (1440 × 900 a 2×: 2880 × 1800). |
@@ -28,7 +42,7 @@ plataforma, rol, módulo, idioma, versión, fecha y origen (y modelo y prompt en
 | `generados-ia/AAAA-MM/ilustraciones/` | Escenas 3D (1024 × 1024, transparentes). |
 | `generados-ia/AAAA-MM/fondos/` | Fondos abstractos azules (1920 × 1080). |
 | `scripts/` | Los scripts que generan todo lo anterior (ver «Cómo regenerar»). |
-| `catalogo.json` | Índice de todo lo nuevo. |
+| `catalogo.json` | Los datos de este catálogo, con la descripción de cada imagen. |
 
 Carpetas de capturas de esta actualización:
 
@@ -38,7 +52,7 @@ Los nombres van en minúscula, sin tildes ni espacios: `<rol>-<módulo>[-<detall
 (por ejemplo `residente-fastpass-datos-de-ingreso_es.png`). Los mockups añaden el formato:
 `residente-inicio-circulo_es.png`.
 
-## Versiones de esta actualización
+## Versiones
 
 | Producto | Versión |
 |---|---|
@@ -50,32 +64,27 @@ Todo sale del ambiente UAT, con cuentas demo y el PH de prueba «Bosques de San 
 Los datos que se ven son ficticios; el teléfono, los correos, la dirección y el mapa de la
 comunidad van difuminados.
 
-## Galería
+## Capturas retiradas
 
-### Capturas
+En diciembre de 2026 se borraron de `screanshots munily/` 30 capturas y mockups de versiones anteriores
+de la app, porque ya tienen una imagen nueva en `capturas/` o `mockups/`. Siguen en el historial de git:
+[ver la carpeta como estaba](https://github.com/snieto-iaout/logosmunily/tree/1d39dda/screanshots%20munily)
+(commit `1d39dda`).
 
-{{GALERIA_CAPTURAS}}
+Las otras {{N_ANTERIORES}} se quedan porque nada las reemplaza: son pantallas que la app o el PH de prueba
+de hoy no dejan capturar (registro facial, app de administradores), que no salieron en diciembre o que son
+de otro producto. El motivo de cada una está en su descripción.
 
-### Mockups
+## Cómo se hicieron
 
-Cuatro formatos, todos con fondo transparente y marcos dibujados en CSS (biseles negros redondeados):
-celular sobre círculo azul `#3888E8` con tarjetas recortadas de la misma captura, portátil + celular,
-celular inclinado en 3D y celular solo.
+**Mockups.** Los marcos se dibujan en CSS (biseles negros redondeados) alrededor de una captura real; el
+círculo es azul `#3888E8` y las tarjetas flotantes son recortes de la misma captura.
 
-{{GALERIA_MOCKUPS}}
-
-### Imágenes generadas con IA
-
-Generadas con el gateway nan (`https://api.nan.builders/v1`), modelo **flux-2-klein** por
-`/images/edits`, con tres íconos del repo como referencia de estilo (`ticket.png`,
-`secure-shield 1.png` y `Gimnasio.png`). Se probaron los modelos de imagen disponibles:
-qwen-image-2.1 da un estilo de arcilla parecido pero no acepta imágenes de referencia
-(`/images/edits` no está soportado), y flux-2-klein con referencias es el que mejor copia el
-acabado brillante de los íconos existentes. Las imágenes no llevan texto, letras ni logos; el fondo
-se quita con rembg y una máscara de color, se recortan con margen y se exportan a PNG y WebP.
-El prompt exacto de cada una está en `catalogo.json`.
-
-{{GALERIA_IA}}
+**Imágenes de IA.** Generadas con el gateway nan (`https://api.nan.builders/v1`), modelo
+**flux-2-klein** por `/images/edits`, con tres íconos del repo como referencia de estilo (`ticket.png`,
+`secure-shield 1.png` y `Gimnasio.png`). Se probó también qwen-image-2.1, pero no acepta imágenes de
+referencia. El fondo se quita con rembg y una máscara de color, se recortan con margen y se exportan a
+PNG y WebP. El prompt exacto de cada una está en `catalogo.json`.
 
 ## Cómo regenerar
 
@@ -100,10 +109,13 @@ y para la app, el CLI de Limrun (`lim`) con `adb`.
    prompts en `scripts/ia-lista.json`, tope de llamadas en `NAN_TOPE`) y luego
    `uv run --python 3.12 --with "rembg[cpu]" --with pillow python scripts/posproceso-ia.py AAAA-MM`
 8. **Catálogo y este README:** `node scripts/catalogo.mjs` (la plantilla es
-   `scripts/README.plantilla.md`).
+   `scripts/README.plantilla.md`; el README no se edita a mano). Las descripciones están en el campo
+   `descripcion` de `catalogo.json` y se conservan en cada corrida. Si agregas imágenes, el script las
+   incluye y avisa cuáles no tienen descripción: escríbela ahí mirando la imagen, no por el nombre, y
+   corre el script otra vez. Los íconos llevan además `tema`; las capturas, `pantalla`.
 
 Para una versión nueva, usa carpetas nuevas (`capturas/AAAA-MM_v<versión>/…`, `mockups/AAAA-MM/`,
-`generados-ia/AAAA-MM/`): nunca reemplaces las anteriores.
+`generados-ia/AAAA-MM/`): nunca sobrescribas las anteriores.
 
 **Datos de ejemplo.** Para que las pantallas no salgan vacías, antes de capturar se crean datos
 ficticios en UAT y al terminar se deshacen: dashboard con

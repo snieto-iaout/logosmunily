@@ -1,7 +1,11 @@
-// Escribe catalogo.json y README.md a partir de lo que hay en capturas/, mockups/ y generados-ia/.
+// Escribe catalogo.json y README.md a partir de todas las imágenes del repo: logos, ICONOS 3D Munily/,
+// screanshots munily/ (versión anterior), capturas/, mockups/ y generados-ia/.
 //   node scripts/catalogo.mjs
 // Lee scripts/capturas.json (versiones y metadatos de capturas), tmp/mockups/mockups.json y
 // tmp/ia/posproceso.json (modelo y prompt de cada imagen IA). Si un tmp falta, usa el catálogo anterior.
+// Lo que se escribe a mano vive en catalogo.json y se conserva en cada corrida: `descripcion`, `pantalla`,
+// `tema` (íconos) y `motivo` (versión anterior). Si a una imagen le falta la descripción, el script la agrega
+// con `descripcion` vacía y avisa: se escribe en catalogo.json, mirando la imagen, y se corre otra vez.
 import fs from 'node:fs';
 import path from 'node:path';
 
@@ -10,7 +14,8 @@ const RAW = 'https://raw.githubusercontent.com/snieto-iaout/logosmunily/main/';
 const leer = (r, def) => fs.existsSync(path.join(RAIZ, r)) ? JSON.parse(fs.readFileSync(path.join(RAIZ, r), 'utf8')) : def;
 const caps = leer('scripts/capturas.json');
 const anterior = leer('catalogo.json', { archivos: [] }).archivos;
-const deAntes = (ruta) => anterior.find((a) => a.ruta === ruta);
+const nfc = (r) => r.normalize('NFC'); // algunos nombres traen la tilde descompuesta
+const deAntes = (ruta) => anterior.find((a) => nfc(a.ruta) === nfc(ruta));
 const fecha = (ruta) => (deAntes(ruta)?.fecha) ?? new Date().toISOString().slice(0, 10);
 const enc = (r) => r.split('/').map(encodeURIComponent).join('/');
 
@@ -63,8 +68,33 @@ for (const ruta of recorrer('generados-ia').filter((r) => r.endsWith('.png'))) {
   } : previo);
 }
 
+// Logos, íconos de la marca y versión anterior (screanshots munily/)
+const IMAGEN = /\.(png|webp|jpe?g|svg)$/i;
+for (const ruta of fs.readdirSync(RAIZ).filter((r) => IMAGEN.test(r))) {
+  archivos.push({ ruta, tipo: 'logo', fecha: deAntes(ruta)?.fecha ?? '2026-06-24', origen: 'original de marca' });
+}
+for (const ruta of recorrer('ICONOS 3D Munily').filter((r) => IMAGEN.test(r))) {
+  archivos.push({ ruta, tipo: 'icono-marca', tema: deAntes(ruta)?.tema ?? 'otros', fecha: deAntes(ruta)?.fecha ?? '2026-06-24', origen: 'original de marca' });
+}
+for (const ruta of recorrer('screanshots munily').filter((r) => IMAGEN.test(r))) {
+  const p = deAntes(ruta) ?? {};
+  archivos.push({
+    ruta, tipo: 'version-anterior', plataforma: p.rol === 'administrador' && /computador/.test(ruta) ? 'web' : 'android',
+    rol: p.rol ?? null, idioma: p.idioma ?? null, version: 'anterior (jun-2026)', fecha: '2026-06-25',
+    origen: p.origen ?? 'mockup', motivo: p.motivo ?? '',
+  });
+}
+
+// Lo escrito a mano se hereda del catálogo anterior
+for (const a of archivos) {
+  const p = deAntes(a.ruta);
+  if (p?.pantalla) a.pantalla = p.pantalla;
+  a.descripcion = p?.descripcion ?? '';
+}
+const sinDescripcion = archivos.filter((a) => !a.descripcion).map((a) => a.ruta);
+
 const catalogo = {
-  descripcion: 'Catálogo de las capturas, mockups e imágenes generadas con IA del repo de marca de Munily. Cada ruta se sirve en raw.githubusercontent.com con la base indicada.',
+  descripcion: 'Catálogo de todas las imágenes del repo de marca de Munily. Cada ruta se sirve en raw.githubusercontent.com con la base indicada.',
   base_raw: RAW,
   actualizado: new Date().toISOString().slice(0, 10),
   versiones: { app_residentes: caps.version_app, munily_operativo: caps.version_operativo, dashboard: caps.version_dashboard },
@@ -74,38 +104,77 @@ const catalogo = {
 fs.writeFileSync(path.join(RAIZ, 'catalogo.json'), JSON.stringify(catalogo, null, 2) + '\n');
 
 // README
-const img = (r, w) => `<img src="${enc(r)}" width="${w}" alt="${path.basename(r)}">`;
-function tabla(lista, ancho, cols) {
-  const filas = [];
-  for (let i = 0; i < lista.length; i += cols) {
-    const t = lista.slice(i, i + cols);
-    filas.push('| ' + t.map((a) => `${img(a.ruta, ancho)}<br><sub><a href="${RAW}${enc(a.ruta)}">${path.basename(a.ruta)}</a></sub>`).join(' | ') + ' |');
-    if (i === 0) filas.splice(0, 0, '| ' + t.map(() => ' ').join(' | ') + ' |', '|' + t.map(() => ':---:').join('|') + '|');
-  }
-  return filas.join('\n');
-}
 const grupo = (f) => archivos.filter(f);
-const secCapturas = [];
-for (const [titulo, app] of [['App de residentes', 'app-residentes'], ['Munily Operativo (guardas)', 'munily-operativo'], ['Dashboard de administradores', 'dashboard-admin']]) {
-  for (const idioma of ['es', 'en']) {
-    const l = grupo((a) => a.origen === 'captura' && a.app === app && a.idioma === idioma);
-    if (!l.length) continue;
-    secCapturas.push(`#### ${titulo} · ${idioma.toUpperCase()} (${l.length})\n\n${tabla(l, app === 'dashboard-admin' ? 260 : 150, app === 'dashboard-admin' ? 4 : 6)}`);
-  }
+const MES = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
+const mesDe = (f) => `${MES[Number(f.slice(5, 7)) - 1]}-${f.slice(0, 4)}`;
+const IDIOMA = { es: 'español', en: 'inglés' };
+const ORIGEN = { captura: 'Captura real', mockup: 'Mockup armado con capturas', IA: 'Generada con IA', 'original de marca': 'Original de marca' };
+const PLATAFORMA = { android: 'Android', web: 'Web', 'web + android': 'Web y Android' };
+const PRODUCTO = { residente: 'App', operativo: 'Munily Operativo' };
+
+// Frase final de la descripción: versión, fecha e idioma (o modelo, en las de IA)
+function cola(a) {
+  if (a.origen === 'IA') return ` Generado con IA (${a.modelo}), ${mesDe(a.fecha)}.`;
+  if (a.tipo === 'version-anterior') return ` En ${IDIOMA[a.idioma]}.<br>**Versión anterior (jun-2026), sin reemplazo.** ${a.motivo}`;
+  if (a.tipo === 'captura') return a.plataforma === 'web'
+    ? ` Dashboard del ${a.fecha}, ${IDIOMA[a.idioma]}.` : ` ${PRODUCTO[a.rol]} ${a.version}, ${mesDe(a.fecha)}, ${IDIOMA[a.idioma]}.`;
+  if (a.tipo === 'mockup') return a.formato === 'laptop-celular'
+    ? ` Dashboard del ${a.fecha} y app ${caps.version_app}, ${IDIOMA[a.idioma]}.` : ` ${PRODUCTO[a.rol]} ${a.version}, ${mesDe(a.fecha)}, ${IDIOMA[a.idioma]}.`;
+  return '';
 }
-const mks = grupo((a) => a.origen === 'mockup');
-const secMockups = ['circulo', 'laptop-celular', 'inclinado', 'solo'].map((f) => {
-  const l = mks.filter((a) => a.formato === f);
-  const nombre = { circulo: 'Celular sobre círculo azul con tarjetas flotantes', 'laptop-celular': 'Portátil + celular', inclinado: 'Celular inclinado en 3D', solo: 'Celular solo' }[f];
-  return l.length ? `#### ${nombre} (${l.length})\n\n${tabla(l, f === 'laptop-celular' ? 300 : 180, f === 'laptop-celular' ? 3 : 4)}` : '';
-}).filter(Boolean);
-const secIA = [['icono-3d', 'Íconos 3D', 110, 7], ['ilustracion', 'Ilustraciones', 180, 4], ['fondo', 'Fondos', 260, 3]].map(([t, n, w, c]) => {
-  const l = grupo((a) => a.tipo === t);
-  return l.length ? `#### ${n} (${l.length})\n\n${tabla(l, w, c)}` : '';
-}).filter(Boolean);
+const celda = (t) => String(t).replaceAll('|', '\\|');
+function tabla(lista) {
+  const conPantalla = lista.some((a) => a.pantalla);
+  const filas = lista.map((a) => {
+    const nombre = path.basename(a.ruta);
+    const mini = `<a href="${enc(a.ruta)}"><img src="${enc(a.webp ?? a.ruta)}" width="80" alt=""></a>`;
+    const c = [mini, `[${nombre.replace(/([\\_*[\]])/g, '\\$1')}](${enc(a.ruta)})`, celda((a.descripcion || '**Falta la descripción.**') + cola(a))];
+    if (conPantalla) c.push([[PLATAFORMA[a.plataforma], a.rol].filter(Boolean).join(' · '), a.pantalla].filter(Boolean).map(celda).join('<br>'));
+    c.push(a.tipo === 'version-anterior' && a.origen === 'captura' ? 'Captura; parece del diseño (hora 00:00 y datos de plantilla)' : ORIGEN[a.origen]);
+    return `| ${c.join(' | ')} |`;
+  });
+  return [conPantalla ? '| Imagen | Archivo | Qué es | Plataforma, rol y pantalla | Origen |' : '| Imagen | Archivo | Qué es | Origen |',
+    conPantalla ? '|:---:|---|---|---|---|' : '|:---:|---|---|---|', ...filas].join('\n');
+}
+const plegable = (titulo, lista) => lista.length
+  ? `<details>\n<summary><b>${titulo}</b> (${lista.length})</summary>\n\n${tabla(lista)}\n\n</details>` : '';
+
+const TEMAS = {
+  seguridad: 'Seguridad y acceso', finanzas: 'Administración, finanzas y reportes', comunicacion: 'Comunicación',
+  areas: 'Áreas comunes, deporte y ocio', servicios: 'Servicios, proveedores y entregas', edificios: 'Edificios, comunidades y personas',
+  tecnologia: 'Mario, Maia y tecnología', estados: 'Estados y señales', otros: 'Sin clasificar',
+};
+const viejas = (roles) => grupo((a) => a.tipo === 'version-anterior' && roles.includes(a.rol));
+const deApp = (app, titulo, roles) => [
+  ...['es', 'en'].map((id) => plegable(`${titulo} en ${IDIOMA[id]}`, grupo((a) => a.tipo === 'captura' && a.app === app && a.idioma === id))),
+  plegable('Versión anterior (jun-2026), sin reemplazo', viejas(roles)),
+];
+const FORMATOS = { circulo: 'Celular sobre un círculo azul, con tarjetas flotantes', 'laptop-celular': 'Portátil y celular', inclinado: 'Celular inclinado', solo: 'Celular de frente' };
+const mks = grupo((a) => a.tipo === 'mockup');
+const iconos = grupo((a) => a.tipo === 'icono-marca');
+const otras = grupo((a) => a.tipo === 'version-anterior' && !['residente', 'operativo', 'administrador'].includes(a.rol));
+const SECCIONES = [
+  ['Logos', 'Es el único logo válido de Munily: la IA nunca lo genera.', [tabla(grupo((a) => a.tipo === 'logo'))], grupo((a) => a.tipo === 'logo').length],
+  ['Íconos 3D', 'Los originales de la marca, de `ICONOS 3D Munily/`. Algunos nombres no describen el dibujo; la descripción lo dice.',
+    Object.entries(TEMAS).map(([t, n]) => plegable(n, iconos.filter((a) => (TEMAS[a.tema] ? a.tema : 'otros') === t))), iconos.length],
+  ['App de residentes', 'Capturas de la app que usan los residentes.', deApp('app-residentes', 'Capturas', ['residente']),
+    grupo((a) => a.app === 'app-residentes').length + viejas(['residente']).length],
+  ['Munily Operativo', 'Capturas de la app que usan los guardas.', deApp('munily-operativo', 'Capturas', ['operativo']),
+    grupo((a) => a.app === 'munily-operativo').length + viejas(['operativo']).length],
+  ['Dashboard', 'Capturas de la plataforma web de los administradores. Las anteriores incluyen Munily Financiero y el software contable.', deApp('dashboard-admin', 'Capturas', ['administrador']),
+    grupo((a) => a.app === 'dashboard-admin').length + viejas(['administrador']).length],
+  ['Mockups', 'Celulares y portátiles armados en código con las capturas de arriba. Fondo transparente, en PNG y WebP.',
+    Object.entries(FORMATOS).map(([f, n]) => plegable(n, mks.filter((a) => a.formato === f))), mks.length],
+  ['Imágenes de IA', 'Generadas con IA en el estilo de los íconos de la marca, en PNG y WebP. No llevan logos ni textos.',
+    [['icono-3d', 'Íconos 3D'], ['ilustracion', 'Ilustraciones'], ['fondo', 'Fondos']].map(([t, n]) => plegable(n, grupo((a) => a.tipo === t))), grupo((a) => a.origen === 'IA').length],
+  ...(otras.length ? [['Sin clasificar', 'Falta anotar el rol en `catalogo.json`.', [tabla(otras)], otras.length]] : []),
+];
+const ancla = (t) => t.toLowerCase().replaceAll(' ', '-');
+const indice = SECCIONES.map(([t, , , c]) => `- [${t}](#${ancla(t)}) (${c})`).join('\n');
+const cuerpo = SECCIONES.map(([t, intro, partes]) => `### ${t}\n\n${intro}\n\n${partes.filter(Boolean).join('\n\n')}`).join('\n\n');
 
 const n = (f) => grupo(f).length;
-const carpetasCapturas = [...new Set(archivos.filter((a) => a.origen === 'captura').map((a) => a.ruta.split('/').slice(0, 3).join('/')))];
+const carpetasCapturas = [...new Set(archivos.filter((a) => a.tipo === 'captura').map((a) => a.ruta.split('/').slice(0, 3).join('/')))];
 const plantilla = fs.readFileSync(path.join(RAIZ, 'scripts/README.plantilla.md'), 'utf8');
 const readme = plantilla
   .replaceAll('{{RAW}}', RAW)
@@ -113,12 +182,14 @@ const readme = plantilla
   .replaceAll('{{V_APP}}', caps.version_app)
   .replaceAll('{{V_OPERATIVO}}', caps.version_operativo)
   .replaceAll('{{V_DASHBOARD}}', caps.version_dashboard)
-  .replaceAll('{{N_CAPTURAS}}', String(n((a) => a.origen === 'captura')))
+  .replaceAll('{{N_CAPTURAS}}', String(n((a) => a.tipo === 'captura')))
   .replaceAll('{{N_MOCKUPS}}', String(mks.length))
   .replaceAll('{{N_IA}}', String(n((a) => a.origen === 'IA')))
   .replaceAll('{{CARPETAS_CAPTURAS}}', carpetasCapturas.map((c) => `- \`${c}/\``).join('\n'))
-  .replace('{{GALERIA_CAPTURAS}}', secCapturas.join('\n\n'))
-  .replace('{{GALERIA_MOCKUPS}}', secMockups.join('\n\n'))
-  .replace('{{GALERIA_IA}}', secIA.join('\n\n'));
+  .replaceAll('{{N_TOTAL}}', String(archivos.length))
+  .replaceAll('{{N_ANTERIORES}}', String(n((a) => a.tipo === 'version-anterior')))
+  .replace('{{INDICE}}', () => indice)
+  .replace('{{CATALOGO}}', () => cuerpo);
 fs.writeFileSync(path.join(RAIZ, 'README.md'), readme);
-console.log(`catalogo.json: ${archivos.length} archivos (capturas ${n((a) => a.origen === 'captura')}, mockups ${mks.length}, IA ${n((a) => a.origen === 'IA')}); README.md escrito`);
+console.log(`catalogo.json: ${archivos.length} archivos (capturas ${n((a) => a.tipo === 'captura')}, mockups ${mks.length}, IA ${n((a) => a.origen === 'IA')}); README.md escrito`);
+if (sinDescripcion.length) console.warn(`FALTA la descripción de ${sinDescripcion.length} imagen(es); escríbela en catalogo.json y corre otra vez:\n  ${sinDescripcion.join('\n  ')}`);
