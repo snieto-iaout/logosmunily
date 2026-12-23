@@ -1477,7 +1477,7 @@
       "origen": "captura",
       "entorno": "UAT, cuentas demo y PH de prueba",
       "pantalla": "Método de pago",
-      "descripcion": "Cuenta bancaria ficticia para pagar la cuota, con el botón de copiar."
+      "descripcion": "Cuenta bancaria ficticia para pagar la cuota, con el botón de copiar. Se reemplazaron el nombre del banco y el número de cuenta por un texto genérico (23-dic-2026)."
     },
     {
       "ruta": "capturas/2026-12_v2.55.1/app-residentes/es/residente-notificaciones_es.png",
@@ -5342,7 +5342,7 @@
       "origen": "mockup",
       "motivo": "La app 2.55.1 no tiene modo administrador, así que esta pantalla no se puede capturar.",
       "pantalla": "Munily Financiero",
-      "descripcion": "Celular con Munily Financiero para la junta directiva: salud financiera, cuentas del edificio y «Pregúntale a Mario»."
+      "descripcion": "Celular con Munily Financiero para la junta directiva: salud financiera, cuentas del edificio y «Pregúntale a Mario». Se reemplazaron el nombre del banco y los números de cuenta por un texto genérico (23-dic-2026)."
     },
     {
       "ruta": "screanshots munily/mockup app admin  vista subrallado  panelcontable .png",
@@ -5355,7 +5355,7 @@
       "origen": "mockup",
       "motivo": "La app 2.55.1 no tiene modo administrador, así que esta pantalla no se puede capturar.",
       "pantalla": "Munily Financiero",
-      "descripcion": "El mismo celular de Munily Financiero, con dos tarjetas flotantes: recaudo del edificio y saldo por cobrar."
+      "descripcion": "El mismo celular de Munily Financiero, con dos tarjetas flotantes: recaudo del edificio y saldo por cobrar. Se reemplazaron el nombre del banco y los números de cuenta por un texto genérico (23-dic-2026)."
     },
     {
       "ruta": "screanshots munily/mockup app admin vista  PQRS .webp",
