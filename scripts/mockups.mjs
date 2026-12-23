@@ -37,8 +37,8 @@ function celular(img, ancho, extra = '') {
   const r = Math.round(ancho * 0.13);
   return `
   <div class="cel" style="width:${ancho + 2 * b}px;height:${alto + 2 * b}px;border-radius:${r}px;padding:${b}px;${extra}">
-    <span class="boton" style="right:-${Math.round(b * 0.35)}px;top:${Math.round(alto * 0.17)}px;height:${Math.round(alto * 0.08)}px"></span>
-    <span class="boton" style="right:-${Math.round(b * 0.35)}px;top:${Math.round(alto * 0.28)}px;height:${Math.round(alto * 0.13)}px"></span>
+    <span class="boton" style="width:${Math.round(b * 0.35)}px;right:-${Math.round(b * 0.35)}px;top:${Math.round(alto * 0.17)}px;height:${Math.round(alto * 0.08)}px"></span>
+    <span class="boton" style="width:${Math.round(b * 0.35)}px;right:-${Math.round(b * 0.35)}px;top:${Math.round(alto * 0.28)}px;height:${Math.round(alto * 0.13)}px"></span>
     <div class="pantalla" style="border-radius:${r - b}px;background-image:url('${img}')">
       <span class="camara" style="width:${Math.round(ancho * 0.038)}px;height:${Math.round(ancho * 0.038)}px;top:${Math.round(ancho * 0.022)}px"></span>
     </div>
@@ -101,9 +101,13 @@ function html(m) {
     cuerpo = `<div style="position:absolute;inset:0;perspective:2400px">
       ${celular(img, cw, `left:${(ancho - cw) / 2 - 20}px;top:${(alto - ch) / 2 - 20}px;transform:rotateY(-22deg) rotateX(8deg) rotateZ(-6deg)`)}</div>`;
   } else if (m.formato === 'solo') {
-    ancho = 900; alto = 1600;
-    const cw = 620, ch = Math.round(cw * AL / AP);
-    cuerpo = celular(img, cw, `left:${(ancho - cw) / 2 - 22}px;top:${(alto - ch) / 2 - 40}px`);
+    [ancho, alto] = m.lienzo ?? [900, 1600];
+    const cw = m.celular ?? 620, ch = Math.round(cw * AL / AP);
+    // sin sombra, el celular va centrado; su marco mide el ancho de la pantalla más cuatro biseles
+    const b = Math.round(cw * 0.035);
+    cuerpo = m.sombra === false
+      ? celular(img, cw, `left:${Math.round((ancho - cw) / 2) - 2 * b}px;top:${Math.round((alto - ch) / 2) - 2 * b}px;box-shadow:inset 0 0 0 3px #3a3b42`)
+      : celular(img, cw, `left:${(ancho - cw) / 2 - 22}px;top:${(alto - ch) / 2 - 40}px`);
   } else if (m.formato === 'laptop-celular') {
     ancho = 2400; alto = 1500;
     const pc = url(path.join(cfg.dashboard, m.idioma, m.pantalla));

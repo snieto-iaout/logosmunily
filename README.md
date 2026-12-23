@@ -9,7 +9,7 @@ Logos, íconos 3D, capturas de la app y del dashboard, mockups e imágenes gener
 **URL raw base:** `https://raw.githubusercontent.com/snieto-iaout/logosmunily/main/` + la ruta del archivo (con los espacios como `%20`). Ejemplo:
 `https://raw.githubusercontent.com/snieto-iaout/logosmunily/main/munily-logo-positive.png`
 
-Última actualización: **2026-12-23** · 404 imágenes. Cada una está en el catálogo de abajo y en
+Última actualización: **2026-12-23** · 406 imágenes. Cada una está en el catálogo de abajo y en
 [`catalogo.json`](catalogo.json), con su descripción, tipo, plataforma, rol, idioma, versión, fecha y
 origen (y el modelo y el prompt en las de IA).
 
@@ -20,7 +20,7 @@ origen (y el modelo y el prompt en las de IA).
 - [App de residentes](#app-de-residentes) (100)
 - [Munily Operativo](#munily-operativo) (25)
 - [Dashboard](#dashboard) (36)
-- [Mockups](#mockups) (41)
+- [Mockups](#mockups) (43)
 - [Imágenes de IA](#imágenes-de-ia) (42)
 
 Más abajo: [carpetas](#carpetas) · [versiones](#versiones) · [capturas retiradas](#capturas-retiradas) ·
@@ -571,7 +571,7 @@ Celulares y portátiles armados en código con las capturas de arriba. Fondo tra
 </details>
 
 <details>
-<summary><b>Celular de frente</b> (10)</summary>
+<summary><b>Celular de frente</b> (12)</summary>
 
 | Imagen | Archivo | Qué es | Plataforma, rol y pantalla | Origen |
 |:---:|---|---|---|---|
@@ -583,6 +583,8 @@ Celulares y portátiles armados en código con las capturas de arriba. Fondo tra
 | <a href="mockups/2026-12/residente-configuraciones-solo_es.png"><img src="mockups/2026-12/residente-configuraciones-solo_es.webp" width="80" alt=""></a> | [residente-configuraciones-solo\_es.png](mockups/2026-12/residente-configuraciones-solo_es.png) | Mockup: celular de frente con el menú de configuraciones del residente. App 2.55.1, dic-2026, español. | Android · residente<br>Configuraciones | Mockup armado con capturas |
 | <a href="mockups/2026-12/residente-onboarding-codigo-solo_es.png"><img src="mockups/2026-12/residente-onboarding-codigo-solo_es.webp" width="80" alt=""></a> | [residente-onboarding-codigo-solo\_es.png](mockups/2026-12/residente-onboarding-codigo-solo_es.png) | Mockup: celular de frente con el código del edificio ya escrito (pre-registro). App 2.55.1, dic-2026, español. | Android · residente<br>Código del edificio, lleno | Mockup armado con capturas |
 | <a href="mockups/2026-12/residente-onboarding-gracias-solo_es.png"><img src="mockups/2026-12/residente-onboarding-gracias-solo_es.webp" width="80" alt=""></a> | [residente-onboarding-gracias-solo\_es.png](mockups/2026-12/residente-onboarding-gracias-solo_es.png) | Mockup: celular de frente con el mensaje final del pre-registro, «¡Gracias por registrarte!». App 2.55.1, dic-2026, español. | Android · residente<br>Gracias por registrarte | Mockup armado con capturas |
+| <a href="mockups/2026-12/residente-pqrs-solo_en.png"><img src="mockups/2026-12/residente-pqrs-solo_en.webp" width="80" alt=""></a> | [residente-pqrs-solo\_en.png](mockups/2026-12/residente-pqrs-solo_en.png) | Mockup: celular grande de frente, sin sombra, con la lista de PQRS: cambio de luces, mudanza y fuga de agua, todas vencidas. Mide lo mismo que el antiguo «MOCKUP PQRS.png». App 2.55.1, dic-2026, inglés. | Android · residente<br>Requests | Mockup armado con capturas |
+| <a href="mockups/2026-12/residente-pqrs-solo_es.png"><img src="mockups/2026-12/residente-pqrs-solo_es.webp" width="80" alt=""></a> | [residente-pqrs-solo\_es.png](mockups/2026-12/residente-pqrs-solo_es.png) | Mockup: celular grande de frente, sin sombra, con la lista de PQRS: cambio de luces, mudanza y fuga de agua, todas vencidas. Mide lo mismo que el antiguo «MOCKUP PQRS.png». App 2.55.1, dic-2026, español. | Android · residente<br>PQRS | Mockup armado con capturas |
 | <a href="mockups/2026-12/residente-reservas-mis-reservas-solo_es.png"><img src="mockups/2026-12/residente-reservas-mis-reservas-solo_es.webp" width="80" alt=""></a> | [residente-reservas-mis-reservas-solo\_es.png](mockups/2026-12/residente-reservas-mis-reservas-solo_es.png) | Mockup: celular de frente con tres reservas aprobadas en «Mis reservas». App 2.55.1, dic-2026, español. | Android · residente<br>Reserva de áreas · Mis reservas | Mockup armado con capturas |
 | <a href="mockups/2026-12/residente-visitas-crear-solo_es.png"><img src="mockups/2026-12/residente-visitas-crear-solo_es.webp" width="80" alt=""></a> | [residente-visitas-crear-solo\_es.png](mockups/2026-12/residente-visitas-crear-solo_es.png) | Mockup: celular de frente con el menú de «Crear visita» abierto. App 2.55.1, dic-2026, español. | Android · residente<br>Visitas, menú para crear | Mockup armado con capturas |
 

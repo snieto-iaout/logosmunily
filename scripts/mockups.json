@@ -1,5 +1,5 @@
 {
- "_nota": "Cada mockup se arma con capturas reales de capturas/. Recortes de tarjetas en píxeles de la captura (x1, y1, x2, y2), sobre 1080 × 2340. Formatos: circulo (celular sobre círculo azul con tarjetas flotantes), laptop-celular, inclinado y solo.",
+ "_nota": "Cada mockup se arma con capturas reales de capturas/. Recortes de tarjetas en píxeles de la captura (x1, y1, x2, y2), sobre 1080 × 2340. Formatos: circulo (celular sobre círculo azul con tarjetas flotantes), laptop-celular, inclinado y solo. En «solo» se puede cambiar el lienzo, el ancho de la pantalla (celular) y quitar la sombra.",
  "app": "capturas/2026-12_v2.55.1",
  "dashboard": "capturas/2026-12_uat-2026-12-15/dashboard-admin",
  "mockups": [
@@ -334,6 +334,26 @@
    "idioma": "en",
    "pantalla": "dashboard-chats_en.png",
    "captura": "app-residentes/en/residente-mensajes-chat_en.png"
+  },
+  {
+   "formato": "solo",
+   "rol": "residente",
+   "modulo": "pqrs",
+   "idioma": "es",
+   "captura": "app-residentes/es/residente-pqrs_es.png",
+   "lienzo": [1080, 1920],
+   "celular": 786,
+   "sombra": false
+  },
+  {
+   "formato": "solo",
+   "rol": "residente",
+   "modulo": "pqrs",
+   "idioma": "en",
+   "captura": "app-residentes/en/residente-pqrs_en.png",
+   "lienzo": [1080, 1920],
+   "celular": 786,
+   "sombra": false
   }
  ]
 }

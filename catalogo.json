@@ -7,7 +7,7 @@
     "munily_operativo": "2.55.1",
     "dashboard": "UAT, 15-dic-2026 (el dashboard no muestra número de versión)"
   },
-  "total": 404,
+  "total": 406,
   "archivos": [
     {
       "ruta": "capturas/2026-12_uat-2026-12-15/dashboard-admin/en/dashboard-acceso-frecuente_en.png",
@@ -2813,6 +2813,44 @@
       "tamano": "1600x1600",
       "pantalla": "PQRS",
       "descripcion": "Mockup: celular con la lista de PQRS sobre un círculo azul, con una tarjeta flotante de una solicitud."
+    },
+    {
+      "ruta": "mockups/2026-12/residente-pqrs-solo_en.png",
+      "webp": "mockups/2026-12/residente-pqrs-solo_en.webp",
+      "tipo": "mockup",
+      "formato": "solo",
+      "plataforma": "android",
+      "rol": "residente",
+      "modulo": "pqrs",
+      "idioma": "en",
+      "version": "2.55.1",
+      "fecha": "2026-12-23",
+      "origen": "mockup",
+      "capturas": [
+        "capturas/2026-12_v2.55.1/app-residentes/en/residente-pqrs_en.png"
+      ],
+      "tamano": "1080x1920",
+      "pantalla": "Requests",
+      "descripcion": "Mockup: celular grande de frente, sin sombra, con la lista de PQRS: cambio de luces, mudanza y fuga de agua, todas vencidas. Mide lo mismo que el antiguo «MOCKUP PQRS.png»."
+    },
+    {
+      "ruta": "mockups/2026-12/residente-pqrs-solo_es.png",
+      "webp": "mockups/2026-12/residente-pqrs-solo_es.webp",
+      "tipo": "mockup",
+      "formato": "solo",
+      "plataforma": "android",
+      "rol": "residente",
+      "modulo": "pqrs",
+      "idioma": "es",
+      "version": "2.55.1",
+      "fecha": "2026-12-23",
+      "origen": "mockup",
+      "capturas": [
+        "capturas/2026-12_v2.55.1/app-residentes/es/residente-pqrs_es.png"
+      ],
+      "tamano": "1080x1920",
+      "pantalla": "PQRS",
+      "descripcion": "Mockup: celular grande de frente, sin sombra, con la lista de PQRS: cambio de luces, mudanza y fuga de agua, todas vencidas. Mide lo mismo que el antiguo «MOCKUP PQRS.png»."
     },
     {
       "ruta": "mockups/2026-12/residente-reservas-areas-circulo_es.png",
